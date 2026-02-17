@@ -1,0 +1,1731 @@
+%!PS-Adobe-3.0
+%%Title: MATLAB Command Window
+%%Creator: PScript5.dll Version 5.2.2
+%%CreationDate: 2/3/2026 20:25:33
+%%For: HomePC
+%%BoundingBox: (atend)
+%%Pages: (atend)
+%%Orientation: Portrait
+%%PageOrder: Special
+%%DocumentNeededResources: (atend)
+%%DocumentSuppliedResources: (atend)
+%%DocumentData: Clean7Bit
+%%TargetDevice: (PDFCreator) (3010) 096
+%%LanguageLevel: 3
+%%EndComments
+
+%%BeginDefaults
+%%PageBoundingBox: 0 0 612 792
+%%ViewingOrientation: 1 0 0 1
+%%EndDefaults
+
+
+%%BeginProlog
+%%BeginResource: file Pscript_WinNT_ErrorHandler 5.0 0
+/currentpacking where{pop/oldpack currentpacking def/setpacking where{pop false
+setpacking}if}if/$brkpage 64 dict def $brkpage begin/prnt{dup type/stringtype
+ne{=string cvs}if dup length 6 mul/tx exch def/ty 10 def currentpoint/toy exch
+def/tox exch def 1 setgray newpath tox toy 2 sub moveto 0 ty rlineto tx 0
+rlineto 0 ty neg rlineto closepath fill tox toy moveto 0 setgray show}bind def
+/nl{currentpoint exch pop lmargin exch moveto 0 -10 rmoveto}def/=={/cp 0 def
+typeprint nl}def/typeprint{dup type exec}readonly def/lmargin 72 def/rmargin 72
+def/tprint{dup length cp add rmargin gt{nl/cp 0 def}if dup length cp add/cp
+exch def prnt}readonly def/cvsprint{=string cvs tprint( )tprint}readonly def
+/integertype{cvsprint}readonly def/realtype{cvsprint}readonly def/booleantype
+{cvsprint}readonly def/operatortype{(--)tprint =string cvs tprint(-- )tprint}
+readonly def/marktype{pop(-mark- )tprint}readonly def/dicttype{pop
+(-dictionary- )tprint}readonly def/nulltype{pop(-null- )tprint}readonly def
+/filetype{pop(-filestream- )tprint}readonly def/savetype{pop(-savelevel- )
+tprint}readonly def/fonttype{pop(-fontid- )tprint}readonly def/nametype{dup
+xcheck not{(/)tprint}if cvsprint}readonly def/stringtype{dup rcheck{(\()tprint
+tprint(\))tprint}{pop(-string- )tprint}ifelse}readonly def/arraytype{dup rcheck
+{dup xcheck{({)tprint{typeprint}forall(})tprint}{([)tprint{typeprint}forall(])
+tprint}ifelse}{pop(-array- )tprint}ifelse}readonly def/packedarraytype{dup
+rcheck{dup xcheck{({)tprint{typeprint}forall(})tprint}{([)tprint{typeprint}
+forall(])tprint}ifelse}{pop(-packedarray- )tprint}ifelse}readonly def/courier
+/Courier findfont 10 scalefont def end errordict/handleerror{systemdict begin
+$error begin $brkpage begin newerror{/newerror false store vmstatus pop pop 0
+ne{grestoreall}if errorname(VMerror)ne{showpage}if initgraphics courier setfont
+lmargin 720 moveto errorname(VMerror)eq{userdict/ehsave known{clear userdict
+/ehsave get restore 2 vmreclaim}if vmstatus exch pop exch pop PrtVMMsg}{
+(ERROR: )prnt errorname prnt nl(OFFENDING COMMAND: )prnt/command load prnt
+$error/ostack known{nl nl(STACK:)prnt nl nl $error/ostack get aload length{==}
+repeat}if}ifelse systemdict/showpage get exec(%%[ Error: )print errorname
+=print(; OffendingCommand: )print/command load =print( ]%%)= flush}if end end
+end}dup 0 systemdict put dup 4 $brkpage put bind readonly put/currentpacking
+where{pop/setpacking where{pop oldpack setpacking}if}if
+%%EndResource
+userdict /Pscript_WinNT_Incr 230 dict dup begin put
+%%BeginResource: file Pscript_FatalError 5.0 0
+userdict begin/FatalErrorIf{{initgraphics findfont 1 index 0 eq{exch pop}{dup
+length dict begin{1 index/FID ne{def}{pop pop}ifelse}forall/Encoding
+{ISOLatin1Encoding}stopped{StandardEncoding}if def currentdict end
+/ErrFont-Latin1 exch definefont}ifelse exch scalefont setfont counttomark 3 div
+cvi{moveto show}repeat showpage quit}{cleartomark}ifelse}bind def end
+%%EndResource
+userdict begin/PrtVMMsg{vmstatus exch sub exch pop gt{[
+(This job requires more memory than is available in this printer.)100 500
+(Try one or more of the following, and then print again:)100 485
+(For the output format, choose Optimize For Portability.)115 470
+(In the Device Settings page, make sure the Available PostScript Memory is accurate.)
+115 455(Reduce the number of fonts in the document.)115 440
+(Print the document in parts.)115 425 12/Times-Roman showpage
+(%%[ PrinterError: Low Printer VM ]%%)= true FatalErrorIf}if}bind def end
+version cvi 2016 ge{/VM?{pop}bind def}{/VM? userdict/PrtVMMsg get def}ifelse
+105000 VM?
+%%BeginResource: file Pscript_Win_Basic 5.0 0
+/d/def load def/,/load load d/~/exch , d/?/ifelse , d/!/pop , d/`/begin , d/^
+/index , d/@/dup , d/+/translate , d/$/roll , d/U/userdict , d/M/moveto , d/-
+/rlineto , d/&/currentdict , d/:/gsave , d/;/grestore , d/F/false , d/T/true ,
+d/N/newpath , d/E/end , d/Ac/arc , d/An/arcn , d/A/ashow , d/D/awidthshow , d/C
+/closepath , d/V/div , d/O/eofill , d/L/fill , d/I/lineto , d/-c/curveto , d/-M
+/rmoveto , d/+S/scale , d/Ji/setfont , d/Lc/setlinecap , d/Lj/setlinejoin , d
+/Lw/setlinewidth , d/Lm/setmiterlimit , d/sd/setdash , d/S/show , d/LH/showpage
+, d/K/stroke , d/W/widthshow , d/R/rotate , d/L2? false/languagelevel where{pop
+languagelevel 2 ge{pop true}if}if d L2?{/xS/xshow , d/yS/yshow , d/zS/xyshow ,
+d}if/b{bind d}bind d/bd{bind d}bind d/xd{~ d}bd/ld{, d}bd/bn/bind ld/lw/Lw ld
+/lc/Lc ld/lj/Lj ld/sg/setgray ld/ADO_mxRot null d/self & d/OrgMx matrix
+currentmatrix d/reinitialize{: OrgMx setmatrix[/TextInit/GraphInit/UtilsInit
+counttomark{@ where{self eq}{F}?{cvx exec}{!}?}repeat cleartomark ;}b
+/initialize{`{/Pscript_Win_Data where{!}{U/Pscript_Win_Data & put}?/ADO_mxRot ~
+d/TextInitialised? F d reinitialize E}{U/Pscript_Win_Data 230 dict @ ` put
+/ADO_mxRot ~ d/TextInitialised? F d reinitialize}?}b/terminate{!{& self eq
+{exit}{E}?}loop E}b/suspend/terminate , d/resume{` Pscript_Win_Data `}b U `
+/lucas 21690 d/featurebegin{countdictstack lucas[}b/featurecleanup{stopped
+{cleartomark @ lucas eq{! exit}if}loop countdictstack ~ sub @ 0 gt{{E}repeat}
+{!}?}b E/snap{transform 0.25 sub round 0.25 add ~ 0.25 sub round 0.25 add ~
+itransform}b/dsnap{dtransform round ~ round ~ idtransform}b/nonzero_round{@ 0.5
+ge{round}{@ -0.5 lt{round}{0 ge{1}{-1}?}?}?}b/nonzero_dsnap{dtransform
+nonzero_round ~ nonzero_round ~ idtransform}b U<04>cvn{}put/rr{1 ^ 0 - 0 ~ -
+neg 0 - C}b/irp{4 -2 $ + +S fx 4 2 $ M 1 ^ 0 - 0 ~ - neg 0 -}b/rp{4 2 $ M 1 ^ 0
+- 0 ~ - neg 0 -}b/solid{[]0 sd}b/g{@ not{U/DefIf_save save put}if U/DefIf_bool
+2 ^ put}b/DefIf_El{if U/DefIf_bool get not @{U/DefIf_save get restore}if}b/e
+{DefIf_El !}b/UDF{L2?{undefinefont}{!}?}b/UDR{L2?{undefineresource}{! !}?}b
+/freeVM{/Courier findfont[40 0 0 -40 0 0]makefont Ji 2 vmreclaim}b/hfRedefFont
+{findfont @ length dict `{1 ^/FID ne{d}{! !}?}forall & E @ ` ~{/CharStrings 1
+dict `/.notdef 0 d & E d}if/Encoding 256 array 0 1 255{1 ^ ~/.notdef put}for d
+E definefont !}bind d/hfMkCIDFont{/CIDFont findresource @ length 2 add dict `{1
+^ @/FID eq ~ @/XUID eq ~/UIDBase eq or or{! !}{d}?}forall/CDevProc ~ d/Metrics2
+16 dict d/CIDFontName 1 ^ d & E 1 ^ ~/CIDFont defineresource ![~]composefont !}
+bind d
+%%EndResource
+%%BeginResource: file Pscript_Win_Utils_L2 5.0 0
+/rf/rectfill , d/fx{1 1 dtransform @ 0 ge{1 sub 0.5}{1 add -0.5}? 3 -1 $ @ 0 ge
+{1 sub 0.5}{1 add -0.5}? 3 1 $ 4 1 $ idtransform 4 -2 $ idtransform}b/BZ{4 -2 $
+snap + +S fx rf}b/rs/rectstroke , d/rc/rectclip , d/UtilsInit{currentglobal{F
+setglobal}if}b/scol{! setcolor}b/colspA/DeviceGray d/colspABC/DeviceRGB d
+/colspRefresh{colspABC setcolorspace}b/SetColSpace{colspABC setcolorspace}b
+/resourcestatus where{!/ColorRendering/ProcSet resourcestatus{! ! T}{F}?}{F}?
+not{/ColorRendering<</GetHalftoneName{currenthalftone @/HalftoneName known{
+/HalftoneName get}{!/none}?}bn/GetPageDeviceName{currentpagedevice @
+/PageDeviceName known{/PageDeviceName get @ null eq{!/none}if}{!/none}?}bn
+/GetSubstituteCRD{!/DefaultColorRendering/ColorRendering resourcestatus{! !
+/DefaultColorRendering}{(DefaultColorRendering*){cvn exit}127 string
+/ColorRendering resourceforall}?}bn>>/defineresource where{!/ProcSet
+defineresource !}{! !}?}if/buildcrdname{/ColorRendering/ProcSet findresource `
+mark GetHalftoneName @ type @/nametype ne ~/stringtype ne and{!/none}if(.)
+GetPageDeviceName @ type @/nametype ne ~/stringtype ne and{!/none}if(.)5 ^ 0 5
+-1 1{^ length add}for string 6 1 $ 5 ^ 5{~ 1 ^ cvs length 1 ^ length 1 ^ sub
+getinterval}repeat ! cvn 3 1 $ ! ! E}b/definecolorrendering{~ buildcrdname ~
+/ColorRendering defineresource !}b/findcolorrendering where{!}{
+/findcolorrendering{buildcrdname @/ColorRendering resourcestatus{! ! T}{
+/ColorRendering/ProcSet findresource ` GetSubstituteCRD E F}?}b}?
+/selectcolorrendering{findcolorrendering !/ColorRendering findresource
+setcolorrendering}b/G2UBegin{findresource/FontInfo get/GlyphNames2Unicode get
+`}bind d/G2CCBegin{findresource/FontInfo get/GlyphNames2HostCode get `}bind d
+/G2UEnd{E}bind d/AddFontInfoBegin{/FontInfo 8 dict @ `}bind d/AddFontInfo{
+/GlyphNames2Unicode 16 dict d/GlyphNames2HostCode 16 dict d}bind d
+/AddFontInfoEnd{E d}bind d/T0AddCFFMtx2{/CIDFont findresource/Metrics2 get ` d
+E}bind d
+%%EndResource
+end
+%%EndProlog
+
+%%BeginSetup
+statusdict begin (%%[ ProductName: ) print product print ( ]%%)= flush end
+[ 1 0 0 1 0 0 ] false Pscript_WinNT_Incr dup /initialize get exec
+featurebegin{
+%%BeginNonPPDFeature: JobTimeout 0
+0 /languagelevel where{pop languagelevel}{1}ifelse 2 ge{1 dict dup/JobTimeout  4 -1 roll put setuserparams}{statusdict/setjobtimeout get exec}ifelse
+%%EndNonPPDFeature
+}featurecleanup
+
+featurebegin{
+%%BeginNonPPDFeature: WaitTimeout 300
+300 /languagelevel where{pop languagelevel}{1}ifelse 2 ge{1 dict dup/WaitTimeout 4 -1 roll put setuserparams}{statusdict/waittimeout 3 -1 roll put}ifelse
+%%EndNonPPDFeature
+}featurecleanup
+
+featurebegin{
+%%BeginFeature: *Resolution 600dpi
+<< /HWResolution [600 600] >> setpagedevice
+%%EndFeature
+}featurecleanup
+featurebegin{
+%%BeginFeature: *PageSize Letter
+<< /PageSize [612 792] /ImagingBBox null >> setpagedevice
+%%EndFeature
+}featurecleanup
+1 setlinecap 1 setlinejoin
+/mysetup [ 72 600 V 0 0 -72 600 V 0 792 ] def 
+%%EndSetup
+
+userdict begin /ehsave save def end
+%%Page: 1 1
+%%PageBoundingBox: 0 0 612 792
+%%EndPageComments
+%%BeginPageSetup
+/DeviceRGB dup setcolorspace /colspABC exch def
+mysetup concat colspRefresh
+%%EndPageSetup
+
+/DeviceGray dup setcolorspace /colspABC exch def
+0 5 scol Pscript_WinNT_Incr begin
+%%BeginResource: file Pscript_Text 5.0 0
+/TextInit{TextInitialised? not{/Pscript_Windows_Font & d/TextInitialised? T d
+/fM[1 0 0 1 0 0]d/mFM matrix d/iMat[1 0 0.212557 1 0 0]d}if}b/copyfont{1 ^
+length add dict `{1 ^/FID ne{d}{! !}?}forall & E}b/EncodeDict 11 dict d/bullets
+{{/bullet}repeat}b/rF{3 copyfont @ ` ~ EncodeDict ~ get/Encoding ~ 3 ^/0 eq{&
+/CharStrings known{CharStrings/Eth known not{! EncodeDict/ANSIEncodingOld get}
+if}if}if d E}b/mF{@ 7 1 $ findfont ~{@/Encoding get @ StandardEncoding eq{! T}{
+{ISOLatin1Encoding}stopped{! F}{eq}?{T}{@ ` T 32 1 127{Encoding 1 ^ get
+StandardEncoding 3 -1 $ get eq and}for E}?}?}{F}?{1 ^ ~ rF}{0 copyfont}? 6 -2 $
+! ! ~ !/pd_charset @ where{~ get 128 eq{@ FDV 2 copy get @ length array copy
+put pd_CoverFCRange}if}{!}? 2 ^ ~ definefont fM 5 4 -1 $ put fM 4 0 put fM
+makefont Pscript_Windows_Font 3 1 $ put}b/sLT{: Lw -M currentpoint snap M 0 - 0
+Lc K ;}b/xUP null d/yUP null d/uW null d/xSP null d/ySP null d/sW null d/sSU{N
+/uW ~ d/yUP ~ d/xUP ~ d}b/sU{xUP yUP uW sLT}b/sST{N/sW ~ d/ySP ~ d/xSP ~ d}b/sT
+{xSP ySP sW sLT}b/sR{: + R 0 0 M}b/sRxy{: matrix astore concat 0 0 M}b/eR/; , d
+/AddOrigFP{{&/FontInfo known{&/FontInfo get length 6 add}{6}? dict `
+/WinPitchAndFamily ~ d/WinCharSet ~ d/OrigFontType ~ d/OrigFontStyle ~ d
+/OrigFontName ~ d & E/FontInfo ~ d}{! ! ! ! !}?}b/mFS{makefont
+Pscript_Windows_Font 3 1 $ put}b/mF42D{0 copyfont `/FontName ~ d 2 copy ~ sub 1
+add dict `/.notdef 0 d 2 copy 1 ~{@ 3 ^ sub Encoding ~ get ~ d}for & E
+/CharStrings ~ d ! ! & @ E/FontName get ~ definefont}b/mF42{15 dict ` @ 4 1 $
+FontName ~ d/FontType 0 d/FMapType 2 d/FontMatrix[1 0 0 1 0 0]d 1 ^ 254 add 255
+idiv @ array/Encoding ~ d 0 1 3 -1 $ 1 sub{@ Encoding 3 1 $ put}for/FDepVector
+Encoding length array d/CharStrings 2 dict `/.notdef 0 d & E d 0 1 Encoding
+length 1 sub{@ @ 10 lt{! FontName length 1 add string}{100 lt{FontName length 2
+add string}{FontName length 3 add string}?}? @ 0 FontName @ length string cvs
+putinterval @ 3 -1 $ @ 4 1 $ 3 string cvs FontName length ~ putinterval cvn 1 ^
+256 mul @ 255 add 3 -1 $ 4 ^ findfont mF42D FDepVector 3 1 $ put}for & @ E
+/FontName get ~ definefont ! ! ! mF}b/mF_OTF_V{~ ! ~ ! 4 -1 $ ! findfont 2 ^ ~
+definefont fM @ @ 4 6 -1 $ neg put 5 0 put 90 matrix R matrix concatmatrix
+makefont Pscript_Windows_Font 3 1 $ put}b/mF_TTF_V{3{~ !}repeat 3 -1 $ !
+findfont 1 ^ ~ definefont Pscript_Windows_Font 3 1 $ put}b/UmF{L2?
+{Pscript_Windows_Font ~ undef}{!}?}b/UmF42{@ findfont/FDepVector get{/FontName
+get undefinefont}forall undefinefont}b
+%%EndResource
+end reinitialize
+Pscript_WinNT_Incr begin
+%%BeginResource: file Pscript_Encoding256 5.0 0
+/CharCol256Encoding[/.notdef/breve/caron/dotaccent/dotlessi/fi/fl/fraction
+/hungarumlaut/Lslash/lslash/minus/ogonek/ring/Zcaron/zcaron/.notdef/.notdef
+/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
+/.notdef/.notdef/.notdef/.notdef/.notdef/space/exclam/quotedbl/numbersign
+/dollar/percent/ampersand/quotesingle/parenleft/parenright/asterisk/plus/comma
+/hyphen/period/slash/zero/one/two/three/four/five/six/seven/eight/nine/colon
+/semicolon/less/equal/greater/question/at/A/B/C/D/E/F/G/H/I/J/K/L/M/N/O/P/Q/R/S
+/T/U/V/W/X/Y/Z/bracketleft/backslash/bracketright/asciicircum/underscore/grave
+/a/b/c/d/e/f/g/h/i/j/k/l/m/n/o/p/q/r/s/t/u/v/w/x/y/z/braceleft/bar/braceright
+/asciitilde/.notdef/Euro/.notdef/quotesinglbase/florin/quotedblbase/ellipsis
+/dagger/daggerdbl/circumflex/perthousand/Scaron/guilsinglleft/OE/.notdef
+/.notdef/.notdef/.notdef/quoteleft/quoteright/quotedblleft/quotedblright/bullet
+/endash/emdash/tilde/trademark/scaron/guilsinglright/oe/.notdef/.notdef
+/Ydieresis/.notdef/exclamdown/cent/sterling/currency/yen/brokenbar/section
+/dieresis/copyright/ordfeminine/guillemotleft/logicalnot/.notdef/registered
+/macron/degree/plusminus/twosuperior/threesuperior/acute/mu/paragraph
+/periodcentered/cedilla/onesuperior/ordmasculine/guillemotright/onequarter
+/onehalf/threequarters/questiondown/Agrave/Aacute/Acircumflex/Atilde/Adieresis
+/Aring/AE/Ccedilla/Egrave/Eacute/Ecircumflex/Edieresis/Igrave/Iacute
+/Icircumflex/Idieresis/Eth/Ntilde/Ograve/Oacute/Ocircumflex/Otilde/Odieresis
+/multiply/Oslash/Ugrave/Uacute/Ucircumflex/Udieresis/Yacute/Thorn/germandbls
+/agrave/aacute/acircumflex/atilde/adieresis/aring/ae/ccedilla/egrave/eacute
+/ecircumflex/edieresis/igrave/iacute/icircumflex/idieresis/eth/ntilde/ograve
+/oacute/ocircumflex/otilde/odieresis/divide/oslash/ugrave/uacute/ucircumflex
+/udieresis/yacute/thorn/ydieresis]def EncodeDict/256 CharCol256Encoding put
+%%EndResource
+end reinitialize
+
+%%IncludeResource: font Courier
+F /F0 0 /256 T /Courier mF 
+/F0S70YFFFFFF8F F0 [112.785 0 0 -113 0 0 ] mFS
+F0S70YFFFFFF8F Ji 
+300 417 M (MATLAB Command Window)[68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68  0]xS 
+4333 417 M (Page 1)[68 68 68 68 68  0]xS 
+/F0S54YFFFFFFAB F0 [84.836 0 0 -85 0 0 ] mFS
+F0S54YFFFFFFAB Ji 
+325 702 M (>> )[51 51  0]xS 
+/DeviceRGB dup setcolorspace /colspABC exch def
+0.75 0 0.75 1 scol 479 702 M (% Define the state matrix A)[51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51  0]xS 
+/DeviceGray dup setcolorspace /colspABC exch def
+0 5 scol 325 813 M (A = [ 0    1    0    0;)[51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51  0]xS 
+325 924 M (     -4   -1    1    0;)[51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51  0]xS 
+325 1035 M (      0    0    0    1;)[51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51  0]xS 
+325 1146 M (      1    0   -3   -2 ];)[51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51  0]xS 
+325 1257 M ( )S 
+/DeviceRGB dup setcolorspace /colspABC exch def
+0.75 0 0.75 1 scol 325 1368 M (% \(a\) Compute eigenvalues)[51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51  0]xS 
+/DeviceGray dup setcolorspace /colspABC exch def
+0 5 scol 325 1479 M (lambda = eig\(A\);)[51 51 51 51 51 51 51 51 51 51 51 51 51 51 51  0]xS 
+325 1590 M ( )S 
+325 1701 M (disp\()[51 51 51 51  0]xS 
+/DeviceRGB dup setcolorspace /colspABC exch def
+0.656 0.035 0.961 1 scol 581 1701 M ('Eigenvalues of A:')[51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51  0]xS 
+/DeviceGray dup setcolorspace /colspABC exch def
+0 5 scol 1554 1701 M (\);)[51  0]xS 
+325 1812 M (disp\(lambda\);)[51 51 51 51 51 51 51 51 51 51 51 51  0]xS 
+325 1923 M ( )S 
+/DeviceRGB dup setcolorspace /colspABC exch def
+0.75 0 0.75 1 scol 325 2034 M (% Sort by real part \(most negative )[51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51
+51 51  0]xS 
+70308 VM?
+Pscript_WinNT_Incr begin
+%%BeginResource: file Pscript_T42Hdr 5.0 0
+/asc42 0.0 d/sF42{/asc42 ~ d Ji}bind d/bS42{0 asc42 -M}bind d/eS42{0 asc42 neg
+-M}b/Is2015?{version cvi 2015 ge}bind d/AllocGlyphStorage{Is2015?{!}{{string}
+forall}?}bind d/Type42DictBegin{25 dict `/FontName ~ d/Encoding ~ d 4 array
+astore cvx/FontBBox ~ d/PaintType 0 d/FontType 42 d/FontMatrix[1 0 0 1 0 0]d
+/CharStrings 256 dict `/.notdef 0 d & E d/sfnts}bind d/Type42DictEnd{& @
+/FontName get ~ definefont ! E}bind d/RDS{string currentfile ~ readstring !}
+executeonly d/PrepFor2015{Is2015?{/GlyphDirectory 16 dict d sfnts 0 get @ 2 ^
+(glyx)putinterval 2 ^(locx)putinterval ! !}{! !}?}bind d/AddT42Char{Is2015?
+{findfont/GlyphDirectory get ` d E ! !}{findfont/sfnts get 4 ^ get 3 ^ 2 ^
+putinterval ! ! ! !}?}bind d/IDStrNull{1 add 2 mul @ string 0 1 3 ^ 1 sub{1 ^ ~
+0 put}for ~ !}bind d/IDStr{@ 1 add 2 mul string 0 1 3 ^{1 ^ ~ @ 2 mul ~ 3 copy
+256 idiv put ~ 1 add ~ 256 mod put}for ~ !}bind d/IDStr2{~ @ 1 add 2 mul string
+0 1 3 ^{1 ^ ~ @ 2 mul ~ 5 ^ add 3 copy 256 idiv put ~ 1 add ~ 256 mod put}for ~
+! ~ !}bind d/CIDT42Begin{25 dict `/CDevProc ~ d/CIDMap ~ d/CIDCount ~ d
+/CIDSystemInfo 3 dict @ ` 3 -1 $/Supplement ~ d 3 -1 $/Ordering ~ d 3 -1 $
+/Registry ~ d E d/CIDFontName ~ d/Encoding ~ d 4 array astore cvx/FontBBox ~ d
+/CharStrings 2 dict @ `/.notdef 0 d E d/GDBytes 2 d/CIDFontType 2 d/FontType 42
+d/PaintType 0 d/FontMatrix[1 0 0 1 0 0]d/Metrics2 16 dict d/sfnts}bind d
+/CIDT42End{CIDFontName & E/CIDFont defineresource !}bind d/T42CIDCP32K{/CIDFont
+findresource @ length dict copy @/FID undef `/CIDFontName ~ d/CIDMap ~ d
+/CIDCount ~ d/Metrics2 8 dict d CIDFontName & E/CIDFont defineresource !}bind d
+/T42CIDCPR{/CIDFont findresource @ length dict copy @/FID undef `/CIDFontName ~
+d &/CDevProc known{[/CDevProc , @ type/operatortype ne{/exec cvx}if/! cvx/! cvx
+/! cvx/! cvx 5/^ cvx 5/^ cvx 0.0 0.0]cvx}{{! ! ! ! ! 5 ^ 5 ^ 0.0 0.0}}? bind
+readonly/CDevProc ~ d CIDFontName & E/CIDFont defineresource !}bind d
+/T0AddT42Char{/CIDFont findresource/GlyphDirectory get ` d E ! !}bind d
+/T0AddT42Mtx2{/CIDFont findresource/Metrics2 get ` d E}bind d/UpdateCIDMap{
+/CIDFont findresource/CIDMap get 3 1 $ putinterval}d/AddXUID{version cvi 3011
+ge{/XUID ~ d}{!}?}bind d/hfDef42CID{/CIDFont findresource @ length dict copy @
+/FID undef `/CIDFontName 2 ^ d @ type @/booleantype ne{/arraytype eq{/CDevProc
+~ d}{matrix @ 4 4 -1 $ put/FontMatrix ~ d}?}{! !}? & E/CIDFont defineresource
+!}bind d/hfDefRT42CID{/CIDFont findresource @ length dict copy @/FID undef `
+/CIDFontName 1 ^ d &/CDevProc known{[/CDevProc , @ type/operatortype ne{/exec
+cvx}if/! cvx/! cvx/! cvx/! cvx 5/^ cvx 5/^ cvx 0.0 0.0]cvx}{{! ! ! ! ! 5 ^ 5 ^
+0.0 0.0}}? bind readonly/CDevProc ~ d & E/CIDFont defineresource !}bind d
+%%EndResource
+end reinitialize
+-0.621 -0.738 1.641 1.172
+ 256 array 0 1 255 {1 index exch /.notdef put} for  /TT2DD6t00
+Type42DictBegin
+[<00010000000a000a000a000a63767420e079001a000000ac000006e26670
+676d122126c200000790000007ee676c7966aa209ed70000796400079dde
+68656164d1ea9ccb00000f8000000036686865610fc30cf000000fb80000
+0024686d7478ea530c9400000fdc00002dc46c6f636127d7639000003da0
+00002dc86d617870128f045900006b68000000207072657099cccfd00000
+6b8800000ddc67646972000000000000000000000000062b0019000005c8
+0025000005c800250000000000000000000000000000043e001800000000
+ffdb00000000ffe800000000ffdb0000fe75ffe8000000000000fed80000
+000000000000000000000000000000000000000000000000000000000000
+000000000000000000000000000000000000000000000000000000000000
+000008000000080000000400000000000000000000000000000000000000
+000000000000000000000000000000000000000000000000000000000000
+000000000000000000000000000000c5006f000cff3bff91fff400bf0068
+0014ff41ff98ffec00000000000000000000000000000000000000000082
+ff7e00df00d200c900b400ad009b00de00d200c500be00b900ab00e300d2
+00c600b900ad00950062000000a4009d0085000000aa00a10094007200ad
+00a100940085000000c50000000000000000000000000000000000000128
+00000000000000000000000000f700f700970141004a00f7000000000000
+000000000000000000000094009400940000000000000000000000000000
+000000000000000000000000000000000000000000000000000000e6ff1a
+00000000000000000000000000000000000000deff22007c007c027502e4
+006f006f009a009100ac00a0000000000000000000000069000000a50073
+007b00c501ed006201bc0066009d00880064008f0250ffea05c900160378
+0016006f00000000000000000000000000000000000000b90088009300a0
+00de00cd00990000000000000096005800790064039cfff1062b000f0750
+000f02affff1007b00000000000000000000000000000096005800790064
+039cfff1062b000f0750000f02affff1007b0000006f0000000000000000
+000000b9008c010a007e00c50031004f009a00420000012800f700a00063
+009400820082009700c600b300b3007c007b009100000000000000000000
+000006440000000004a00019000000000800043e00180000040000000000
+00000534000000000000ffe70000ff780000000000c500940000fed80000
+000000e100760063003c002d001e000fff1fff3bff48ff65ff79ff9dffbd
+00de00b900ad00a600de00d200c500bf00b900a900910197007c0062005c
+005602cc01ed0197007c006f00620056004a011d010d009e009400350000
+00000000000000000000000005c800250000050300000000000008000000
+000000000400000000000000047b000000000000ffdb00000000ffe70000
+000000000000ff3b00000000000000000192011700f700c800c300b800ad
+00a6009c0092008a0080007b00740068005a0050001e003a000001920117
+00f700e500d200c500b900ad008a0080007b00740068005e0054004a0000
+00000141003e0000000000000000000000000000000005d5001900000566
+00000000000008000000000000000400000000000000043e001800c503c2
+00de00000000ffe70000000000000000fe00000000000000000000cd00c5
+00ad00a100940088007c0075006f0063003100f700c600b900a0006300c5
+00b300a10088007c0075006f00630056003100f700c600b900c600940082
+006f0063003e003200190000ff3aff7eff9dffce0057006f02b301280183
+0088008800000000000000000000000000000000000000ac008800c501ed
+006201bc001800de013e0000007c00ac00c5009600000000000000000000
+000000000000000000000000000000000000000000000000000000000000
+000000000000000000000000000000000000000000000000000008000000
+000000000400000000000000000000000000000000000000000000000000
+0000000000000000000000000000000005ed0281009400d200b600ac007b
+0063007e00000000000000000000000000000000000000b904a000c50063
+000000000000000000000000000000000000000000000000000000000000
+00000000000000000000000000000000000000000000006100ac00d00000
+000000000000000000000000003e00ac00b700d50097003e0079006700d8
+050300620378007f000000000000000000000000000000000000000005ed
+00000000000008000104005c000004000000000000000000000000000000
+ffdb000000000000000000000000000000000000000000000000003e0503
+00d8011200ad009300d800f700ad00b700790067050300d8009200000000
+00000000000000000000000000000000000000000000076c000c00000000
+000000000000080000ac00a0000004000000000000000503002300000000
+000000000000ffdd0000000000000000fd1c0000000000000000017200c6
+00ad0096009f00bd0085008f009800a600d2009a00b400a600a6007d007d
+00ac00de00de006b0011005d0060009403340305046d00a10082008a0089
+007f00880141017b01da02460242000040415249483e3c3b3a3938373635
+34333231302f2e2d2c2b2a292827262524232221201f1e1d1c1b1a191817
+161514131211100f0e0d0c0b0a090807060504030201002c0118b0184358
+456ab0194360b00c2344231020b00c4ef04d2fb000121b21231120332f59
+2d2c0118b0184358b0052bb000134bb0145058b100403859b0062b1b2123
+1120332f592d2c0118b01843584eb0032510f221b000124d1b2045b00425
+b00425234a6164b0285258212310d61bb0032510f221b0001259592d2cb0
+1a435821211bb00225b0022549b00325b003254a612064b0105058212121
+1bb00325b0032549b0005058b0005058b8ffe238211bb0003821591bb000
+5258b01e38211bb0003821595959592d2c0118b0184358b0052bb000134b
+b0145058b90000ffc03859b0062b1b21231120332f592d2c4e018a10b10c
+194344b00014b1000ce2b00015b90000fff03800b0003cb0282bb0022510
+b0003c2d2c0118b0002fb00114f2b00113b001154db000122d2c0118b018
+4358b0052bb00013b90000ffe038b0062b1b21231120332f592d2c0118b0
+18435845646a23456469b01943646060b00c2344231020b00cf02fb00012
+1b2121208a208a525811331b212159592d2c014bb0c85158b10b0a432343
+650a592d2c004bb0c8515800b10a0b4323430b592d2c00b00c2370b1010c
+3e01b00c2370b1020c453ab10200080d2d2cb0122bb0022545b00225456a
+b0408b60b0022523442121212d2cb0132bb0022545b00225456ab8ffc08c
+60b0022523442121212d2cb000b0122b2121212d2cb000b0132b2121212d
+2c014bb0c85158b00643b00743650a592d2c2069b04061b0008b20b12cc0
+8a8cb8100062602b0c642364615c58b00361592d2cb1000325456854b01c
+4b505a58b0032545b0032545606820b004252344b0042523441bb0032520
+4568208a2344b00325456860b003252344592d2cb00325204568208a2344
+b003254564686560b00425b0016023442d2cb00943588721c01bb0124358
+8745b0112bb00d2344b00d7ae41b038a45186920b00d23448a8a8720b0a0
+5158b0112bb00d2344b00d7ae41b21b00d7ae4595959182d2c208a452345
+6860442d2c456a422d2c01182f2d2c0118b0184358b00425b00425496423
+456469b0408b6120b080626ab00225b00225618cb0194360b00c2344218a
+10b00cf6211b21212121592d2c01b0184358b0022545b002254564606ab0
+0325456a6120b00425456a208a8b65b0042523448cb00325234421211b20
+456a4420456a44592d2c012045b00055b018435a584568234569b0408b61
+20b080626a208a236120b003258b65b0042523448cb00325234421211b21
+21b0192b592d2c018a8a45642345646164422d2cb00425b00425b0192bb0
+184358b00425b00425b00325b01b2b01b0022543b04054b0022543b00054
+5a58b003252045b040614459b0022543b00054b0022543b040545a58b004
+252045b04060445959212121212d2cb0032520b0072587052e23208ab004
+25b00725b0142b1021c4212d2cc02d2c4b525845441b2121592d2cb00243
+583ded181bed592d2c4b505845441b2121592d2c01184b52588a2fed1b21
+2121592d2c4b53234b515a58b003254568b003254568b003256054582121
+211bb00225456860b0032523442121591b212121592d2cb00243583dcd18
+1bcd592d2c462346608a8a462320468a608a61b8ff8062232010238ab10c
+0c8a70456020b0005058b00161b8ffba8b1bb0468c59b0106068013a2d2c
+2045b0032546524bb013515b58b0022546206861b00325b003253f232138
+1b2111592d2c2045b00325465058b0022546206861b00325b003253f2321
+381b2111592d2c004bb0c8515800b00743b006430b592d2c8a10ec2d2cb0
+0c4358211b2046b0005258b8fff0381bb0103859592d2c20b0005558b810
+0063b003254564b00325456461b0005358b0021bb04061b0035925456953
+5845441b2121591b21b0022545b00225456164b028515845441b21215959
+2d2c21210c6423648bb84000622d2c21b08051580c6423648bb82000621b
+b200402f2b59b002602d2c21b0c051580c6423648bb81555621bb200802f
+2b59b002602d2c0c6423648bb84000626023212d2c184b5358b00425b004
+25496423456469b0408b6120b080626ab00225b00225618cb00c2344218a
+10b00cf6211b218a11231220392f592d2cb00225b002254964b0c05458b8
+fff838b008381b2121592d2cb0134358031b02592d2cb0134358021b0359
+2d2cb00a2b2310203cb0172b2d2cb00225b8fff038b0282b8a102320d023
+b0102bb0054358c01b3c59201011b00012012d2c4b53234b515a58381b21
+21592d2c01b0022510d023c901b00113b0001410b0013cb001162d2c01b0
+0013b001b0032549b0031738b001132d2c4b53234b515a5820458a60441b
+2121592d2c184b5358b00425b004254964b00325b00325496468b0408b61
+20b080626ab00225b00225618cb00c234421b004251023b00cf61bb00425
+b0042511122320392f59cc21212d2c0118b0184358b0052546234564611b
+21b00425b004254a59b00e23442310b00eec2310b00eec2d2cb01b435820
+b0016045b000515820b0016020452068b0005558b0206044211b21212159
+1b20b0016020452068b0005558b8ffe06044b01c4b50582045b02060441b
+21591b21212159591b21592d2c462346608a8a462320468a608a61b8ff80
+62232010238ab10c0c8a70456020b0005058b00161b8ff808b1bb0818c59
+683a2d2c4b53234b515a58381b2121592d2c4b5458381b2121592d2c4b52
+587d1b7a592d00000001000000013333f5d9ba6d5f0f3cf5001b08000000
+0000b47fc3d700000000b6165d49fb05fa170d2109620000000900010001
+0000000000010000079afe4b00000d08fb05f62b0d210001000000000000
+00000000000000000b7106000100000000000288000002880000028800e1
+02fd006f050f000f050f00d80559000c0594004a01d5006f029a007b029a
+004a03db006e065c00de028800c804a10094028800c8043200c1050f0082
+050f0134050f00aa050f00d0050f0069050f00f9050f0089050f00de050f
+00b1050f009c028800e1028800e1065c00de065c00de065c00de03600025
+06de005d05850011049a00bf0589006805fe00bf045600bf044a00bf05c8
+006805e100bf024e00be027dff48053900bf044400bf06e400bf05e900bf
+06370068046c00bf06370068050f00bf044f0064050f0012058b00b3053b
+002406d800020502001004fc001104d6005f029a00c5043200c1029a004a
+050f00690400005604ea018b046b0067050900c50419006f0509006f0475
+006f02f1005004fd006f04f700c5025000c5026fff6604ad00c5025000c5
+077800c504f700c504ea006f050900c50509006f034600c50414009d02fe
+004504f700b904240012062a000c04e80058042e00100496007b029a0019
+02fd0134029a0088050f0069058500110585001105890068045600bf05e9
+00bf06370068058b00b3046b0067046b0067046b0067046b0067046b0067
+046b00670419006f0475006f0475006f0475006f0475006f025000940250
+ffe70250ffca0250000c04f700c504ea006f04ea006f04ea006f04ea006f
+04ea006f04f700b904f700b904f700b904f700b9050f00e403780094050f
+00cd050f00f7050f00dd04de00b3050f00d804c900c5050f00cc06d80063
+0675003104ea018b04ea0159065d00de0741001206370068078500de065c
+00de065d00de065d00de050f0050050300c5050f00cb065c00de065d009a
+063e004a04a000de03c200ad03c2007b065d004a06cf006704ea006f0360
+0026028800e1065c00de065d0094050f00ed065d00de06c200c50431006f
+0431004a080000f30288000005850011058500110637006808000068076d
+006f0400006908000063032e006f032e006f028800c8028800c8065c00de
+06a600de042e001004fc001104ca00de0510006202a7006f02a7004a0528
+0050052e0050050f00e4050300de028800c8032e006f0819000c05850011
+045600bf05850011045600bf045600bf024e0093024effc9024e000b024e
+ffe606370068063700680800000006370068058b00b3058b00b3058b00b3
+025000c504ea011704ea012804ea013404ea012804ea021204ea019204ea
+01fe04ea00ed04ea01f404ea01170463001902a00019044f00640414009d
+04d6005f0496007b02fd013405feffe104d2006d04fc0011042e0010046c
+00bf050900c5065d00de065c00de036000c5036000950360009e0669004a
+0669004a06690063050f00ad05c8006804fd006f024e00be044f00640414
+009d058900680419006f058900680419006f0509006f04a1009404000056
+028800c805850011046b006705850011046b006705850011046b00670589
+00680419006f058900680419006f05fe00bf05b6006f05feffe1045600bf
+0475006f045600bf0475006f045600bf0475006f045600bf0475006f0456
+00bf0475006f05c8006804fd006f05c8006804fd006f05c8006804fd006f
+05e100bf04f700c50651003104f70019024effda0250ffdb024effe60250
+ffe7024effda0250ffdb024e007c0250007d04c400be04a100c5027dff48
+026fff66053900bf04ad00c504ad00c5044400ac02500094044400bf0250
+00c5044400bf02fd00c5044400bf031600c505e900bf04f700c505e900bf
+04f700c505e900bf04f700c5058b003105e900bf04f700c50637006804ea
+006f0637006804ea006f0637006804ea006f050f00bf034600c5050f00bf
+034600c5050f00bf0346009a044f00640414009d044f00640414009d050f
+001202fe0045050f001203050045050f001202fe0045058b00b304f700b9
+058b00b304f700b9058b00b304f700b9058b00b304f700b9058b00b304f7
+00b9058b00b304f700b906d80002062a000c04fc0011042e001004d6005f
+0496007b04d6005f0496007b0299005005850011046b00670741001206cf
+00670637006804ea006f044f00640414009d050f001202fe0045046b0031
+04f9006f04f900c5050900c5040d00560475006f051c006f051c006f0475
+009104750091063d008e03cf006f03cf007b0547007b04ad006f0341ffcf
+051c006f04fd006f04b1006f044c000004b5003104f700b904f700c504f7
+00c50315003102f700bf0347007b040c002503d50019026300c5054100c5
+077800b9077800b9077800c50509ffc8051600c5050300c504ea006f067b
+006f0675006f061300630346002803460028036b0028034600c5034600c5
+034a00c5034a0028046700c5046700c50413009d0372ffb60378ffdb03e4
+0028044affe702fe005002fe0045054d00250547005604c5002b0424000c
+062a000e042e000c03e2000c049a007b0594007b04190050044a003803a3
+004a03a3003803a3004a03e2006f054d006f043f00c504ad006304eb006f
+04fe00c503eeffe704ad002703b000c5051c006f03a3004a03a30038083d
+006f07fa006f09bf006f0661004505a60045070a00450311007303110073
+01f8000c02130073021e00250290002502ce007303ec001a02a7000e0250
+007b040c007b028800c8028800c8028800c8028200a702820082029c0056
+029c004a03370025033700940337005d0337005d01ee00ad04ea018b04ea
+018b01ee00ad04ea013404ea018b04ea018b034700c5034700c50250007b
+0250007b03c3009403c3009403c3009403c3009401b4ff2203080000017a
+007302c300730364006f029c003103800025038000250380002503800025
+038000250000fc4a0000fcf70000fc2d0000fc3e0000fc4a0000fb160000
+fc3e0000fd280000fc6f0000fcfd0000fca80000fc470000fc2d0000fd41
+0000fc940000fbc00000fc3e0000fc3e0000fd280000fd280000fd280000
+ff3b0000fca60000fc9a0000fccd0000fccd0000fe13007bff3a0000fd01
+0000fc7b0000fc7b0000fc7c0000fc7b0000fe2b0000fe2b0000fd280000
+fc6f0000fca804ea021f0000fd1b0000fd0c0000fd410000fc7b0000fbdb
+0000fc2d0000fc2d0000fc3e0000fc3e0000fc3e0000fc4a0000fb160000
+fb160000fb850000fb850000fb160000fb150000fb6a0000fd010000fc7b
+0000fc7b0000fbdb0000fc850000fcfe0000fb160000fb050000fe3c0000
+fc3e0000fd280001fc010000fd7e0250007b0250007b04ea0222028800e1
+04eb020904ea00ea05850000028800c8052fffff06b9ffff0327000006e7
+0000066d000006fb000002f1ff9d05850011049a00bf041300bf059a0031
+045600bf04d6005f05e100bf06380068024e00be053900bf0535001306e4
+00bf05e900bf04f700310637006805e200bf046c00bf04bf003e050f0012
+051b001a05a3003e0502001005c8000c065d004a024e000b051b001a058d
+00840438006f04fa008702f100bc04d200b9058d008404d200c5047afffa
+04b9006f0438006f0509002b04fa008704ea008802f100c5045d00c504ab
+002d050300c504640000049afff404ea006f04de00b90493006f0570006f
+0450002804d200b906880063046300070650005d072e006f02f1000c04d2
+00b904ea006f04d200b9072e006f0425006f04fd006f051700040622fff6
+05170004062b006f071500120560006f044a00bf045b0056050300000701
+0063072e006f0509005004e4006f055900bf04de00c50490006303c80031
+0534004a04cf004a0593006904ea006f050f001904630044045d005604de
+00a00419006f026fff66045600bf06440019041300bf05890068044f0064
+024e00be024e000c0295001907c2001f07bd00bf06250019051a00bf0522
+004a05e200bf0585001104a700bf049a00bf041300bf0619004a045600bf
+068900380453004105ed00bf05ed00bf051a00bf059d001f06e400bf05e1
+00bf0637006805e200bf046c00bf05890068050f00120522004a058b003e
+05020010062600bf05090050079d00bf07e100bf05720019066f00bf048e
+00bf0589007207b900bf04f60019046b006704c5006f043300c503f400c5
+0560004a0475006f05d2003103d80056050300c5050300c5047f00c504b3
+002505cf00c5050300c504ea006f050300c5050900c50419006f03f40019
+044700310631006f04e80058054100c50431005006bf00c506fd00c5047c
+001905c900c5040000c504120056068300c5042e003e0475006f05030025
+03f400c50412006f0414009d025000c50250000c02880019064a002506b3
+00c505030025047f00c504470031050300c507010063057e006f05590019
+04750025061f00bf05ae00c50545001904cf0038070800bf066700c50670
+003805a10031083c00bf076f00c504d2001d0456006305a5001905980019
+0637006804ea006f05c300190485002505c300190485002509a3006808a5
+006f0637006804ea006f07010063057e006f07010063057e006f055c0063
+03e800630507003104d2011c04d2011c04d2011c04d2011c041300bf03f4
+00c5047c001903f40031050300bf045d00c506fc0038062b003104530041
+03d80056057800bf04b800c505ef00bf053900c5053900190498002505ec
+001905130019062600bf054100c506c600bf05b000c5083200bf070300c5
+0631006f04f7006f058900680419006f0505001903f4001904f5001203e2
+000c04fc001103e2000c054d0010050b0058072f001905bc0019054d0050
+046f0050051c005004750050050900bf043100c506af00190595001906af
+001905950019024e00be0689003805d20031052200bf046300c505e100bf
+050300c5050900500431005005850011046b006705850011046b00670741
+001206cf0067045600bf0475006f056c007204750091056c007204750091
+0689003805d200310453004103d80056047b00630419005005ed00bf0503
+00c505ed00bf050300c50637006804ea006f0637006804ea006f06370068
+04ea006f0522004a044700310522004a044700310522004a044700310509
+005004310050066f00bf05c900c5000001590000017200000159000001ed
+0000018b000001e1000001b000000159000000000000022b000001a30000
+01fa00000360000001720000004a00000172000000ad0000015900000141
+0000017a00000128000001c8000001c90000000000000172000001280000
+018b000003600000fef10000014d00000238000001410000010f0000010f
+00000238000001b0000001b00000017f0000017f0000ffc2000001590000
+01ed0000021202bb0063000000de020600c5000004be0000009202060094
+000001ee0529007504810025036b00270402000c05b2004d028f000c02b9
+001305b2004d05270075028a002b0439001f0493003e04440063059b004e
+05890032027e000c034e00250551001304ceffe1043100250494003103e3
+00060499001f0554004a0414003805bb0075058d001d04ed000c04ee002b
+04c9002b0244007b03df007b028800c8028800e10380006f0378006f0269
+00000269002f03b2ff5f0269002f07bb0039026900de0832006f0456006f
+0832006f0832006f0514004a0514004a0514004a043f002d043f002d0368
+fefe0368fefe0c15006f0c15006f0cd7006f0cd7006f0666000006660000
+04f9008904f90089036cffe70a02006f0724006f0928006f07a8006f048a
+00a0072f006f0456006f03b2ff5f07bb006b07bb006b0000012800000128
+000001280000012800000128000001280000012800000128050f01c0050f
+0231050f0134050f00a0050f0102050f00a0050f00a0050f0014050f0014
+050f00bf05590019028800c8028800c803cd0063000001280269ffef0269
+fff80269fff800000025026900de03b2ff5f03b2ff5f07bb006b0832006f
+0832006f0832006f0832006f0832006f0832006f0832006f0832006f0514
+004a0514004a0514004a0514004a0514004a0514004a0514004a043f002d
+043f002d043f002d043f002d043f002d043f002d043f002d043f002d043f
+002d0368fefe0368fefe0368fefe0368fefe0368fefe0368fefe0368fefe
+0368fefe0368fefe0c15006f0c15006f0c15006f0cd7006f0cd7006f0666
+000004f900890a02006f0a02006f0a02006f0a02006f0a02006f0a02006f
+0724006f0724006f08b7006f0762000c08b7006f0928006f0928006f0928
+006f08b7006f08b7006f08b7006f08b7006f08b7006f08b7006f07a8006f
+07a8006f07a8006f072f006f072f006f072f006f072f006f04fefebe0456
+006f06310019063100190631001903b2ff5f03b0ff4103b2ff5f03b2ff5f
+03b2ff5f03b2ff5f03b2ff5f03b2ff5f07bb006b07bbff1307bb006b07bb
+006b07bb006b0693006f0693006f0401006f0456006f0000000000000000
+0000fffb000000000000000000000000000000000993007b0709007b0000
+00000000000000000000000000000000000001f4000003840000033a007b
+00000000000000000503007b0000000001f4000001f4000000000000050f
+01c0050f0231050f0134050f00a0050f011c050f004d050f011c050f0014
+050f0014050f00bf050f008804fa006f052c0019052800940528009405dc
+002c03ce0000043e000c0566005604f4006f05260019073b0088073b0088
+050f003e050f003e045f005105f00000076c00ad07e70088052800940528
+009405090082054d00560489007b0566005604d2006f04d2006f051c00c5
+051c00c505ed003e05ed003e050f003e056600630488006f045f00510509
+008204d200ad050f003e042b000c05280094051c006f04d200ad0534003e
+05fa003e051c00ad051c00ad04190019040c00630000fe7e043e000c043e
+ff020000fc880000fc880000fc880000fc880000fe500000fcea0000fe50
+050f00c502a000cc047500cc047c000c03b900000456003e043e000c04b7
+00000000fc4d0000febf0000fc990000fbaf0000fd600000fcd20000fe50
+0000fd7e05800057050f0082050f0082050f0063050f005d050f005d050f
+005d050f0019050f0031050f0031050f0038061f00190709005006d80002
+062a000c06d80002062a000c06d80002062a000c04fc0011042e00100400
+000008000000040000000800000002ab00000200000001550000050f0000
+028800000100000000720000000000000000000000000000000000000000
+0000029a006f029a006f050f00f70800006304b9014104000056028800c9
+032e006f03c200de02ab00f3055500f3028800c800000000000000000000
+0000000000000000000000000000000000000ad8000c029a009404560094
+06120094029a0063045600630612006302d2001905c80096042500de0360
+0025040000560400000c0400000c03b80019075400ad029a006f0000fd96
+029a00c5029a004a00000000000000000000000000000000000000000000
+00000360006803600060036000b90360007303600098036000780360006e
+0360006a0360006a0360006a01ce006301ce003e036000a0036000680360
+00c5036000950360009e03600060036000b9036000730360009803600078
+0360006e0360006a0360006a0360006a01ce006301ce003e036000d2050f
+003e050f0020050f0063050f00f7050f003e050f003108f40063076a0031
+05100000050f0063050f0094050f0005060000130600001305e7008807e9
+0063052e006f06000013060000130453005504d2005606c600630634001f
+08f0003105260019070900ea05ee008805ee005805f5ffc20575009706a7
+002504cc000007d5003e068e00ea07bc00bf06d80063060b003105a300ea
+073b0088078c003106fd0075064100ea050f00bf050f00bf0675007b0bd8
+00c5053a00240528006f04190056065d004a048d004a0334007b053900bf
+05850011068b0025059a0031080000d20414006f049a004205510059054f
+00de0910004804a7006f0529007504810025036b00270402000c0669004a
+066900330669004a06690033066900510669001d0669004a066900580669
+004a066900380669005106690055030b004a024e00be04b900c506b300c5
+073d00c5053b00240758002409b400240bae002406f900c50502001006d2
+0010092e0010044400bf0589006805fe00bf06e400bf025000c504a000c5
+068e00c5063c00c50424001206420012089200120a7f001206ae00c504e8
+005806aa005808fa0058025000c50419006f0509006f077800c508530069
+05fe00bf08530069076c00b904a000de076c00c504a000de095a00b904a0
+00de05fc00de05fc00b905fc00b905fc00de076c00b9076c00c506c600de
+06c600c5076c00b904a000de076c00c504a000de079100b9079100c50785
+00b904a000de078500de04a000de04a000de07e700b907e700d207e700b9
+07e700d209e700b9095a00b905ce0172061500b906150141061500b90615
+0141080000c5080000b9088800b9088800de077800c5083200f7081d00f7
+081d00c5076c00b9076c00b9040c0172040c00de076c00c5076c00c5040c
+0172040c00de078500c5080000de078500c5077800c5080000de077800c5
+080000de078500c5078500c5078500b9099200b9078500de078500b90597
+00de078500de059700de09a600b9059700de066900de066900b9066900b9
+066900de080000b9080000de09a400b909a400c504a000de04a000de076c
+00b904a000de076c00c504a000de080000de080000c5078500b9059700de
+078500de059700de059700de06ed00ad05bd00de051600de051600de07cf
+00de06c200c5065d00de065d00de060200dc065d00de065d00de060200dc
+04a000e2065d009a065d00de065d00de065d00de065d00f6050300de065d
+0094065d0094078500de065d00de065d00de065d00de065d00de02fd0134
+040c00de04a0013405b000de065d00de065d00de065d00de065d00de06d8
+00de090f00de04ea00de072200de095900de04ea00de04ea00de04ea00de
+065d00de065d00de0391014d065d00de065d00de065d00de065d00de065d
+00de065c00de065d00de065d00de065d00ad04000141065d00de065c00de
+065d00de065c00de065c00de065c00de065c00de065c00de065c00de065d
+00de065c00de065d00de065d00de065d00de065d00de065d00de065d00de
+065d00de065d00de065d00de065d00de065c00de065d00de065c00de065d
+00de065c00de065d00de065d00de065d00de065d00de065d00de065c00de
+065d00de065d00de065d00de065c00de065c00de08f200de08f200de04cd
+00de065d00de065d00de065d00de065d00de065d00de065d00de065d00de
+065d00de065d00de065d00de065d00de065d00de065d00de065d00de065d
+00de065900db065900db065d00de065d00de065c00de065c00de065d00de
+065d00de065c00de065c00de065d00de065d00de065c00de065c00de065c
+00de065c00de065d00de065c00de065d00de065d00de065d00de065d00de
+065d00de065d00de065d00de065d00c5065d00c5065d00c5065d00c5065d
+00c5065d00c5065d00c5065d00c5065d00c5065d00de065d00de065c00de
+065d00de065d00de065d00de065d00de065d00de04d2012804d20128065d
+00de065d00de068e00de065c00de065c00de065c00de065c00de065c00de
+065d00de065d00de065d00de065d00de065d00de065d00de078c00c5078c
+00c5065d00de065d00de04d200de065d00de065d00de065d00de065d00de
+065d00de065c00de065c00de065c00de065c00de05ea014103c2014d065d
+00fb05bf00c907fb00de065d00de065d00de065d00de065d00de065d00de
+065d00de065d00de065d00de065d00de065d00de065d00de065d00de065c
+00de065d00de065d00de0b8800de0b8800de065d00de065d00de065d00de
+065d00de065d00e1065d00e1065d00de065d00de065c00de065c00de065c
+00de065c00de065c00de065c00de065c00de065c00de065c00de065c00de
+065d00de065c00de065c02ba065c00de065c00de065c00de06bf007b065c
+00de0360014d036000000709007b0709007b0709007b0709007b0709007b
+0709007b0709007b0709007b0709007b0709007b08000000080003b60800
+03b608000000080003b608000000080003b6080000000800000008000000
+080000000800000008000322080003b60800032208000322080000000800
+000008000000080003b60800032208000322080000000800000008000000
+080003b60800032208000322080000000800000008000000080000000800
+000008000000080000000800000008000000080000000800000008000000
+080000000800000008000000080000000800040108000000080000000800
+0000068e0063068e0063040c0094040c0094065d00de07d700a4070a00a4
+07d700a4070a0095073b009407150081073b009404310094080000000800
+000004de00b30759007b073b007a07e6007b07e6007b06bf005606bf0056
+06bf006306bf00c506bf003006bf007b06bf007b06bf007b06bf007b050f
+0076050f003608de007b0702007b08de007b0704007b0709007b0709007b
+0785007b06f1007b0429007b076100640648007b07e7007b0648007b070f
+007b06f7006f061d007b0763007b0709007b0709007b0600007b071e007b
+06bf007b06bf007b06bf007b06bf007b04ea007b05e1007b05b0007b0534
+007b0639007b073b007b0709007b0709007b0709007b0709007b0709007b
+0759007b0709007b0759007b0759007b0759007b0759007b0759007b0837
+007b06a6007b068d007b06bf007b0709007b0709007b0639007b0709007b
+0709007b0709007b06bf007b0674007b0674007b0654007b0676007b06b4
+007b06fd007b06bf007b0709007b0674007b0684007b064f007b0688007b
+0709007b0709007b0664007b0709007b0709007b07e7007b079d007b079d
+007b079d007b079d007b0709007b025000de02b300de034700de02a0007b
+02a0007b0483007b0483007b04d5007b0347007b03ef007b0747007b0709
+007b078f007b0709007b0709007b0709007b0709007b0709007b0709007b
+0709007b0709007b0709007b0709007b0709007b0709007b0709007b0709
+007b0709007b0709007b0709007b0709007b0709007b0709007b0709007b
+0709007b0709007b0709007b0709007b0709007b0709007b0709007b0709
+007b0709007b0709007b079d0063052b0063068e0063052b006306c40063
+0800006306f1006306f1006306f100630722006307220063072200630722
+006306d800630722006307220063040c009407e7009407d0006307d00063
+08070063080700630682006306820063079400630794006307c6007b0800
+006306f000630800006306f0006306e800630800006306e80063068e0063
+06d8006307fa006307fa006307e7007b026fff6604ea012804ea014604ea
+01280509006f05c8006804fd006f0539008804ad008f044400bf0250008f
+0444ffca0250ffca05e9008804f7008f050f00880346008f02feffdd04ea
+021f05a3005005280050052e005007db005007db00500000012804cb002b
+065c00de05bb007505bb007505bb007505bb007505290075052900750529
+007504810025036b00270402000c05b2004d028f000c030bfff405270075
+028a002b0439001f0493003e0444006305890032034e0025055100130431
+0025049400310499001f0554004a0414003805bb0075058d001d028f000c
+048100250493003e04940031000000b00000012800000128000001280000
+012800000128036cffe7000001280000012800000128036cffe700000128
+036cffe700000128036cffe700000128036cffe700000128036cffe70378
+006f02690000023fffe80269002f023f001703b2ff5f03c3ff5f0269002f
+023f001707bb00390789004102b6ffe70353ffe7026900de023f00c60832
+006f096c006f02b6ffe70353ffe70456006f043600580832006f096c006f
+02b6ffe70353ffe70832006f096c006f02b6ffe70353ffe70514004a0514
+004a0585ffe705c8ffe70514004a0514004a0585ffe705c8ffe70514004a
+0514004a0585ffe705c8ffe7043f002d04b60026043f002d04b600260368
+fefe0404ff0a0368fefe0404ff0a0c15006f0cfe006f079effe70888ffe7
+0c15006f0cfe006f079effe70888ffe70cd7006f0d08006f081effe70850
+ffe70cd7006f0d08006f081effe70850ffe7066600000697000005f4ffe7
+0625ffe7066600000697000005f4ffe70625ffe704f9008904f900890413
+ffe7047bffe704f9008904f900890413ffe7047bffe70a02006f0a72006f
+03cdffe7044affe70724006f0731006f03cdffe7044affe70928006f091b
+006f03adffe7042affe707a8006f0796006f02d8ffe70353ffe7048a00a0
+0514006f048fffe704f9ffe7072f006f077d006f02b6ffe70353ffe70456
+006f0436005804feffe7047dffe703b2ff5f03c3ff5f07bb006b0789006f
+07bb006b0789006f02b6ffe70353ffe7048aff420561ff5a048aff710561
+ff89048a00000561ffe7048a00000561ffe70000000004d2013404d20149
+04d2012c04d2012404d2015d04d201dd04d2011404d201dd04d2011404d2
+011404d200af0832006f02b6ffe70353ffe7096c006f03cdffe7044affe7
+0724006f0000fd270000fe7d01a30063060d003d083f003d0424ffe70424
+ffe704a9ffe705d3ffe706f1ffe70619ffe704d2ffe704d2ffe704d2ffe7
+04d2ffe7083f003d083f003d083f003d083f003d05b3ffe705c5ffe704a2
+ffe7054fffe7054effe7051cffe704caffe7054dffe70602ffe705b0ffe7
+0444ffe7048cffe704e1ffe70475ffe7054dffe70498ffe7052c00310475
+ffe704fd00310488ffe70488ffe70431ffe705d6ffe704d2ffe705380010
+0477ffe70518ffe7032fffe7032fffe70553ffe705cfffe705cfffe704d2
+ffe70560003e0431ffe7052dffe70416ffe70000fdca03dd003e0238ffe7
+0238ffe70238fdde0000fc750000fd4b0000fdb70000fdf90000fd330000
+fbc50000fc190000fc1e0238ff6b0238fdfd0238fe510238fe560000fde4
+07b300190000fe810000fd660000fcb90000fe2b05b3ffe705c5ffe704a2
+ffe7054dffe704e1ffe70475ffe705d6ffe70518ffe7071fffe70619ffe7
+0000fcd10000fcd1023800c5039100c5050f00e5050f017d050f00c8050f
+0136050f005f050f00c2050f00de050f004b050f00bb050f00d4035600f7
+04000068060d003d083f003d0424ffe70424ffe704a9ffe705d3ffe704d2
+ffe704d2ffe704d2ffe704d2ffe7083f003d083f003d083f003d083f003d
+054fffe7054effe7051cffe704caffe70602ffe705b0ffe70444ffe7048c
+ffe7054dffe70498ffe7052c00310475ffe704fd00310431ffe704d2ffe7
+053800100477ffe70553ffe704d2ffe70560003e0431ffe7052dffe70416
+ffe705560063054dffe70000fdf303a10056021c0056021c0056021c0056
+0458ffe70453ffe70261ffe703ddffe7054effe703aaffe7046bffe703db
+ffe70490ffe7043effe70444ffe7048cffe704e1ffe70475ffe7039dffe7
+0326ffe703be00360475ffe703bd00640316ffe702bfffe70494ffe70378
+ffe703df00290305ffe703a6ffe702d8ffe703e0ffe705cfffe70360ffe7
+0367003102bfffe703baffe70423ffe703e4006303dbffe70458ffe70453
+ffe70261ffe703ddffe7054effe703aaffe7046bffe703dbffe70490ffe7
+043effe70444ffe70444ffe704e1ffe70475ffe7039dffe70326ffe703be
+00360475ffe703bd00640316ffe702bfffe70494ffe70378ffe703df0029
+0305ffe703a6ffe702d8ffe703e0ffe705cfffe70360ffe70367003102bf
+ffe703baffe70423ffe705b3ffe705c5ffe704a2ffe7054fffe7054effe7
+051cffe704caffe7054dffe70633ffe705b0ffe70444ffe7048cffe704e1
+ffe70475ffe7054dffe70466ffe7052c00310475ffe704fd00310488ffe7
+0431ffe705d6ffe704d2ffe7055100290477ffe70518ffe7032fffe70553
+ffe705cfffe704d2ffe7053800310431ffe7052dffe70416ffe705560051
+054dffe705b3ffe705c5ffe704a2ffe7054fffe7054effe7051cffe704ca
+ffe7054dffe70633ffe705b0ffe70444ffe7048cffe704e1ffe70475ffe7
+054dffe70466ffe7052c00310475ffe704fd00310488ffe70431ffe705d6
+ffe704d2ffe7055100290477ffe70518ffe7032fffe70553ffe705cfffe7
+04d2ffe7053800310431ffe7052dffe70416ffe70458ffe70453ffe702c5
+ffe703ddffe7054effe703aaffe7046bffe703dbffe704c1ffe7043effe7
+0444ffe7048cffe704e1ffe70475ffe7039dffe702f4ffe703be00360475
+ffe703bd00640316ffe702bfffe70494ffe70378ffe703df00290305ffe7
+03a6ffe702d8ffe703e0ffe705cfffe70360ffe703c6003102bfffe703ba
+ffe70416ffe703e4005103dbffe70458ffe70453ffe702c5ffe703ddffe7
+054effe703aaffe7046bffe703dbffe704c1ffe7043effe70444ffe7048c
+ffe704e1ffe70475ffe7039dffe702f4ffe703be00360475ffe703bd0064
+0316ffe702bfffe70494ffe70378ffe703df00290305ffe703a6ffe702d8
+ffe703e0ffe705cfffe70360ffe703c6003102bfffe703baffe70416ffe7
+048fffe70416ffe70416ffe70416ffe7048fffcb0416ffaa0416ffe70416
+ffe70414ffe7055fffe70475ffe70475ffe70238fdde0238fdde0238fdde
+0000fc850000fba60000fba60000fbce0000fb870000fb870000fc190000
+fbf30000fbf30000fc1e0000fbb30000fbb30238febd0238fdde0238fdde
+0238fe060238fdbf0238fdbf0238fe510238fe2b0238fe2b0238fe560238
+fdeb0238fdeb0000fdf30424ffe704d2ffe704d2ffe704d2ffe7083f003d
+083f003d083f003d083f003d0424ffe704d2ffe704d2ffe704d2ffe7083f
+003d083f003d083f003d083f003d05b3ffe705b3ffe705b3ffe705b3ffe7
+05c5ffe704a2ffe7054fffe7054effe7054effe7054effe7054effe70635
+ffe7054effe7054effe70623ffe70623ffe707a8ffe7051cffe703aaffe7
+0894ffe704caffe70747ffe705d5ffe705b00026043e002605b00026043e
+00260475ffe70475ffe707f9ffe70444ffe704b1ffe70886ffe704b1ffe7
+04e1ffe704e1ffe704e1ffe70635ffe704e1ffe7089fffe704e1ffe70475
+ffe70883ffe70475ffe7056bffe703f9ffe70498ffe70326ffe70475ffe7
+05dbffe70475ffe70475ffe70475ffe70475ffe70701ffe70701ffe70663
+ffe70663ffe708f1ffe705b3ffe7083fffe70472ffe7072cffe70472ffe7
+0472ffe70569ffe70629ffe704b6ffe704fd0031038b00310488ffe70316
+ffe70431ffe70498ffe70326ffe704d2ffe70477ffe704d2ffe707fbffe7
+072e003105bc0031072e003105bc003105b0004a05b0004a0431ffe70431
+ffe70431ffe70431ffe7066dffe704faffe70711ffe705e0fff505d2ffe7
+05e0fff505ebffe705ebffe705d3ffe705d3ffe70896ffe705d302960238
+ffe70238ffe70238ffe70238ffe70238ffe70238ffe70238ffe70238ffe7
+0238ffe70238ffe70238ffe70238ffe70238ffe70238ffe70238ffe70238
+ffe70238ffe70238ffe70238ffe70238ffe70238ffe70238ffe70238ffe7
+0238ffe70238ffe70238ffe70238ffe70238ffe70238ffe70238ffe70238
+ffe70238ffe70238ffe70238ffe70238ffe70238ffe70238ffe70238ffe7
+0238ffe70238ffe70238ffe70238ffe70238ffe70238ffe70238ffe70238
+ffe70238ffe70238ffe70238ffe70238ffe70238ffe70238ffe70238ffe7
+0238ffe70238ffe70238ffe70238ffe70238ffe70238ffe70238ffe70238
+ffe70238ffe70238ffe70238ffe70238ffe70238ffe70238ffe70238ffe7
+0238ffe70238ffe70238ffe70238ffe70238ffe70238ffe70238ffe70238
+fd4a0238fcfd0238fcb00238fc620238fd4a0238fcfd0238fcb00238fc62
+0238fd4a0238fcfd0238fcb00238fc620238fd4a0238fcfd0238fcb00238
+fc620000fe810000fcb90000fe2b0000fb900000fbf40000fc080000fc6c
+0000fc770000fcdb0000fcd10000fd350000fca30000fb900000fb900000
+fd170000fd170000fbf40000fbf40000fc750000fd4b0000fc310000fc31
+0000fbeb0000fbeb0000fc630000fc630000fc3d0000fc3d0475ffe7079e
+ffe70749ffe70879ffe706c9ffe708d8ffe709feffe703a1005600000000
+0000002a0000002a0000002a0000002a00000094000000fa000002640000
+047200000618000007fa00000850000009220000093800000a6800000ac4
+00000b6000000b8800000bba00000c2e00000d2400000da800000ed80000
+104e000011080000123a000013940000142c000015cc0000171800001792
+0000186600001908000019560000196c00001a9400001d1800001dea0000
+1f480000207800002176000021e20000224e00002378000023e400002418
+0000249400002596000025d600002712000027ae00002918000029fc0000
+2bba00002cb400002e5800002ecc00002f920000308e0000325a0000338a
+0000347a0000350c000035540000356a000035800000362c000036540000
+3696000038040000395400003a6c00003bbc00003cfc00003d8600003efc
+00003fc40000400e000040b8000041a0000041d4000042fe000043b20000
+44d4000045f800004718000047a400004906000049b400004a8c00004b58
+00004d2400004e5e00004fa0000050600000517c000051b4000051ca0000
+5298000052ca000052fc00005322000053500000537e000053b0000053e2
+0000540e0000543e0000546c0000549e000054cc000054fe000055220000
+554e0000557e000055aa000055da00005608000056380000566600005698
+000056c4000056f00000571e0000574a0000577a000057a6000057d20000
+58000000582c0000585c000058f20000598800005a9c00005b5c00005d44
+00005d8c00005df200005f8a0000616a0000633200006388000063c60000
+640a000064540000655200006742000067d800006870000068a4000068ba
+000069ca00006a7200006b1200006ba000006bf800006c9c00006d120000
+6dfe00006eb600006f1e000070c600007274000073b20000742400007464
+000074980000756e00007616000076980000772200007738000077880000
+7788000077b8000077e600007814000079c400007b5e00007b8c00007bba
+00007cb200007dd400007e6400007f0600007f7c000080b4000080e40000
+811a0000815e000083040000835e0000837400008440000084f0000085d2
+000085fe0000869e000087c200008a1800008a4600008a7600008aa40000
+8ad600008b0600008b3400008b6200008b9400008bc400008bf200008c20
+00008c2000008c5000008c7e00008cac00008cdc00008d1000008da40000
+8e4c00008e7a00008ef000008f1c00008fae00009048000090b80000912c
+000091c20000925e000092f200009332000093620000939a000093ca0000
+941800009546000097000000972e0000975a00009830000099700000999e
+00009a6a00009ace00009be000009cf600009e5800009f5c0000a1140000
+a1ae0000a1e60000a2160000a2480000a2700000a2a00000a2d60000a302
+0000a3340000a3660000a4ea0000a5120000a53e0000a56a0000a5a00000
+a5d20000a6080000a63e0000a66a0000a6960000a6cc0000a6fc0000a72e
+0000a7660000a79a0000a9420000aa700000aaac0000aae00000ab120000
+ab420000ab760000aba20000abc80000abfa0000ac2c0000ac5c0000ac92
+0000acc80000acfe0000ad2e0000ad540000af120000af440000af720000
+b0260000b11c0000b14e0000b1800000b1b20000b1e40000b2160000b248
+0000b2760000b2a40000b2d40000b30a0000b3400000b4560000b47c0000
+b4a20000b58c0000b5c00000b6040000b6320000b6580000b6880000b6c4
+0000b6f20000b7640000b7a40000b7e00000b8060000b82a0000b85c0000
+b88c0000b8bc0000b98e0000ba700000baa20000bad20000bb040000bb34
+0000bb720000bbba0000bbf20000bc220000bc480000bc780000bcb00000
+bce40000bd160000bd460000bd780000bda80000bdd80000be100000be42
+0000be7a0000bf180000bfee0000c0200000c0500000c0820000c0b20000
+c0e40000c1140000c14a0000c17e0000c1c20000c2080000c2340000c26a
+0000c29c0000c2ce0000c2fc0000c32c0000c35e0000c3980000c3ca0000
+c3fa0000c4700000c4ca0000c5220000c5520000c5800000c5ae0000c5da
+0000c5fe0000c6220000c6460000c66c0000c7980000c88e0000c9760000
+ca8c0000cb640000ccf00000cdf40000cef80000cff40000d0de0000d244
+0000d3780000d4820000d6080000d7300000d7b60000d96e0000daa60000
+db700000dd120000de740000df4e0000e02e0000e13a0000e1b20000e228
+0000e2820000e3480000e4360000e4a00000e5a40000e6900000e77e0000
+e8940000e9580000ea240000ead60000ebde0000ed220000ee400000ef4c
+0000efe40000f07c0000f1660000f1f20000f2ae0000f32e0000f3b00000
+f4b60000f5c00000f75a0000f7e60000f8b20000f93e0000fa520000fafc
+0000fb940000fc540000fd660000fe1a0000fec00000ffe0000100cc0001
+017200010264000103b6000104c20001067200010724000107da0001087c
+0001094c00010a8000010b7800010c9600010daa00010e1600010f080001
+0fee000110360001117e000112620001134e000114a40001164600011862
+00011a2400011b2c00011d2000011dba00011e9400011f1c00011fa20001
+2036000120f4000121cc000122fa0001239c000123d20001242e000124a6
+00012534000125be0001261c0001267a000127480001280a000128960001
+2922000129c000012a6200012a9c00012ade00012b1a00012b5400012b82
+00012baa00012bd400012c4000012c8e00012cea00012d4800012d9c0001
+2dee00012e6200012ed400012f70000130ea000131240001324200013328
+000133e20001341e00013468000134b2000134fc000135360001355e0001
+358800013608000136a2000136c8000136ee000137580001377e000137b8
+00013878000138fa00013958000139d800013a0000013a4200013a9a0001
+3b0e00013b7800013bc400013c1000013c5c00013ca600013cce00013cf8
+00013d3a00013d7c00013db400013dfa00013e5400013e9600013ed60001
+3f2a00013f8400013fd00001401e000140440001407c000140fe0001415a
+000141f4000142680001428e000142d40001438800014406000144860001
+44f20001455c000145f60001461c00014642000146820001472000014746
+0001476c000147ca0001481800014872000148b800014906000149bc0001
+4a9800014b0c00014b4800014b7000014b9a00014c3400014c8000014ce2
+00014d3800014d7400014db000014e1800014e2800014e6a00014eda0001
+4f0c00014f4000014f7800014fac00014fe0000150100001504e0001507e
+000150b4000150c4000150d400015114000151e6000151f6000152060001
+5216000153be000153ce000153de000154d6000154e6000154f60001557a
+0001558a000155e2000155f2000156be000156ce000157de0001591a0001
+592a00015af200015c6a00015c9c00015cce00015cfc00015d3800015d64
+00015d9200015dc800015fd000016116000162900001646a0001655e0001
+66c0000167bc0001691a000169a800016ad200016bf400016ce600016dec
+00016f9e00016fae000170a8000171ca000172de0001734c0001741e0001
+75c00001771a0001785600017a0a00017a3e00017a7000017a9c00017ade
+00017b0c00017c8000017dca00017ed000017f0800017f3a000180a00001
+822e000183a8000183b8000184e00001862200018828000189f200018ac2
+00018bb400018cf200018e1800018f500001906e000191c0000193000001
+94740001959c0001961a00019680000198220001994200019a4400019a54
+00019a8600019b6c00019b9a00019c9600019ca600019cb600019cce0001
+9d4800019e5400019f3600019fdc00019ff40001a0220001a09e0001a0ae
+0001a1880001a1980001a1a80001a23e0001a24e0001a4840001a57c0001
+a5f60001a60e0001a7da0001a86e0001a87e0001a88e0001a89e0001a8ae
+0001a8be0001a8ce0001a8de0001a9b20001aad80001aae80001ab5a0001
+abec0001ac5c0001ace00001adb60001aeb60001af840001b0700001b1ba
+0001b31c0001b32c0001b4400001b5700001b5bc0001b6680001b6780001
+b8820001b98c0001ba2a0001ba400001bbdc0001bca00001bde00001be54
+0001be640001beba0001beca0001beda0001bf2e0001c0040001c14c0001
+c15c0001c1ce0001c2800001c2e40001c3720001c4320001c5100001c5cc
+0001c6b80001c7b80001c8c80001c8de0001c9fc0001ca120001cae80001
+caf80001cb080001cb200001cbae0001ccbe0001cd940001ce600001ce76
+0001ce8c0001cefe0001d04c0001d1a40001d2840001d37a0001d49e0001
+d5ac0001d7140001d8480001d9f80001dbbc0001dda00001dfae0001e22c
+0001e4f20001e68a0001e81e0001e9360001ea480001ebba0001ecfc0001
+eda80001ee6e0001ee860001ee9c0001f05e0001f1c20001f2f20001f420
+0001f4380001f44e0001f4660001f47c0001f5360001f5ec0001f73e0001
+f7820001f7de0001f81e0001f85e0001f8ac0001f8fa0001f98e0001fa08
+0001fae80001fbe80001feb4000200c6000200de000200f6000202860002
+041a000205c000020760000208d000020a5400020bc200020d1e00020db6
+00020e4a00020ede00020f720002105a00021150000212b4000213da0002
+13f20002140800021470000214d8000215d4000216b2000217a8000218b6
+000219cc00021ae600021b7000021c0000021cae00021d4c00021e020002
+1ed000021f6c00021ffc00022118000222160002237c000224c0000224f2
+0002250a000225200002266c000227b600022854000228f4000229a60002
+2a7200022a8a00022aa000022ab800022ace00022bcc00022d7600022d8e
+00022da400022ea000022f9400022fac00022fe000022ff80002300e0002
+30260002303e00023154000232420002325a00023270000232880002329e
+000232b6000232cc000233e8000234b8000234d0000234e6000234fe0002
+35140002352c000235420002355a0002357000023588000235a0000235b8
+000235ce00023640000236a40002374a00023794000237fa000238480002
+38800002397a000239cc000239de00023a4800023a9c00023aae00023b4e
+00023b6600023bf400023c5c00023c9600023ce000023d2e00023dae0002
+3e4e00023e6000023ef000023f6800023f8800023fa800023fba00023fcc
+0002405e0002407e0002410c00024170000241ea0002421a000242620002
+42c4000242f00002433200024360000243ca000243f80002442400024464
+00024490000244cc000244fc0002452a00024580000245b0000246f20002
+477a0002489c0002490c0002499800024a1800024ab000024b3600024c36
+00024cd600024d2800024dc400024e8000024f140002504e000250e00002
+518c000252780002532a000253fa000254e2000255cc000256d8000257ae
+0002581a00025932000259f400025a1c00025a4400025a7000025ade0002
+5b8e00025bf000025c8a00025d7800025e2a00025e5600025e8200025eae
+00025ee400025f0c00025f4400025f7400025f9a00025fc400025ff00002
+601c000260d800026104000261ac000261d800026284000262b000026410
+0002643a00026590000265b80002669c000266c0000267cc000267f00002
+681c0002684800026878000269c800026a6400026b4000026b6c00026c18
+00026cec00026ddc00026e0e00026e3400026f4e00026f7600026fbe0002
+708c000270d4000271ae0002725200027292000272d00002734c0002741a
+000274fc000275b000027618000276fa000277da0002787e000279200002
+7980000279e200027a6c00027a9a00027aca00027af600027b1a00027c0e
+00027c3400027c6200027e6400027e9000027eba00027ee400027f0e0002
+806a00028096000280c2000280f00002811c0002814800028178000281a8
+000281e40002820c000282400002827a0002829e000283b2000283da0002
+841400028438000284620002848c000284c0000284f80002852800028554
+000286b2000286e40002870800028742000287720002879e000287ca0002
+880400028830000288720002889c000288cc000288fe0002893a00028a50
+00028a7400028ab400028ade00028b0800028b4400028b7000028b9a0002
+8c9a00028d7800028ef800028f2600028f8600028fb2000290ea000292a4
+000292e6000293100002933a0002937c000293a8000293cc000293f60002
+949a000294c0000295d6000296000002974c000297700002984400029868
+0002988e000299fa00029b2e00029b5a00029b8000029ba400029bca0002
+9bfa00029c2c00029c3c00029d7e00029db200029dea00029e2400029ee0
+00029f0800029f3800029f480002a0740002a1ac0002a25a0002a3120002
+a3fa0002a46c0002a5800002a89a0002aa4a0002aa8c0002aabe0002ab56
+0002ac180002ad2a0002adac0002ae460002af240002af340002afde0002
+b1460002b1ac0002b2140002b25e0002b31e0002b32e0002b33e0002b34e
+0002b35e0002b4280002b5360002b6040002b6140002b6240002b6340002
+b6fa0002b8920002ba640002bbd40002bd6a0002bfb00002c0dc0002c208
+0002c3be0002c5980002c79c0002c97c0002cb9c0002cdca0002d0260002
+d35e0002d51c0002d7bc0002d9b40002db520002dd360002de620002df70
+0002e0980002e20e0002e2fe0002e3ee0002e5140002e63a0002e7aa0002
+e91a0002ea400002ebbc0002ed040002ee4c0002ef840002f1040002f234
+0002f3360002f4da0002f6ac0002f8500002f9cc0002fbd60002fd080002
+fe6e0002ff5e000300fe000301b60003023000030248000302b00003032e
+00030414000304f0000305900003065a00030692000307fc000308ae0003
+09f000030b3e00030cd400030e1800030e9200030fd6000311520003118c
+0003126e000313ac00031406000314ca0003155a000316200003174a0003
+180a0003197600031b1800031c7800031e3400031ffe00032144000322f4
+000324c600032688000327e0000329340003296400032992000329c00003
+29ee00032a2000032a5200032a8200032ab200032ab200032ab200032ab2
+00032ab200032ab200032ab200032ab200032ab200032ab200032ab20003
+2ab200032ab200032ab200032ab200032ab200032ab200032ae600032af6
+00032b2000032b3000032b7400032bba00032bd000032be600032c1a0003
+2c4c00032c8800032cbc00032cbc00032cbc00032cbc00032cbc00032cbc
+00032cbc00032cbc00032fbe000330040003307e0003312a000331400003
+31560003316c00033214000333c4000333dc000335600003358c000335f4
+000336760003377800033a2800033a6800033aac00033b1200033b280003
+3b2800033b2800033b2800033b2800033b2800033b2800033c6600033d34
+00033e2e00033f8200034016000341ca0003433400034390000343ba0003
+442000034488000344fa00034596000345b4000345d0000345ec00034608
+0003462600034642000346600003467c0003469c000346ba000346cc0003
+46de000346f000034702000347140003476e0003486800034a9c00034ba6
+00034cca00034e1400034fa4000351e600035436000356b6000357ce0003
+591e00035a8800035b3000035bf000035c6a00035c8200035cf200035d8e
+00035e2a00035e9600035eec00035f0400035fae0003607a0003613c0003
+618c0003620e000362aa0003632c000363e8000364a80003653a000365b4
+000365f00003666a0003670a000367a600036820000368ee000369b60003
+6abc00036b4c00036bb400036c3200036cc000036d1a00036d6c00036da8
+00036e1000036e7800036f0600036f3800036f4800036f60000370260003
+70bc0003712e0003718e000372580003732400037350000373e200037436
+00037446000374560003746600037476000374ce0003751a000375720003
+75be000376140003767a000376d4000377280003776a000377ba0003780a
+0003786200037892000378a2000378e4000379500003798c0003799c0003
+79dc00037a2400037a9400037ac200037ad200037b1800037b7800037b88
+00037b9800037ba800037bb800037bc800037c0c00037c7600037c980003
+7ca800037ce600037d3000037da800037ddc00037dec00037e2000037e64
+00037e7400037e8400037e9400037ea4000380b800038206000384dc0003
+852e00038590000385a6000385bc00038634000386ba000387b0000387c6
+000387dc000388ba0003896800038a1a00038bd000038be600038c6e0003
+8d0400038d1a00038d3000038de400038dfa00038e6800038ee600038efc
+00038f1200038fb800039052000390680003914200039158000393280003
+93fe0003948c000394ec000395020003956200039578000395d80003963a
+000396ea00039700000397c200039892000399ae000399c400039a1a0003
+9a6e00039a8400039ad800039aee00039b0400039b1a00039b7200039c0c
+00039ca200039cb800039d5000039de800039dfe00039e1400039eaa0003
+9ec00003a0160003a1dc0003a3240003a3ea0003a4c00003a4d60003a4ec
+0003a6380003a78e0003a93e0003a9540003a96a0003aae20003abe40003
+abfa0003ae140003ae2a0003aefe0003afd20003b0940003b1680003b17e
+0003b1940003b2040003b21a0003b2de0003b3a60003b3bc0003b3d20003
+b4d60003b57a0003b60e0003b6760003b74c0003b85a0003b8e40003b954
+0003ba660003bae60003bafc0003bb7a0003bbd80003bc0c0003bc660003
+bce40003bd620003bda60003bdfa0003be460003bed40003bf340003bfc4
+0003bffa0003c04a0003c0b20003c1280003c1600003c1e80003c23e0003
+c3080003c3820003c3980003c3fa0003c4100003c4280003c4480003c52e
+0003c6b00003c8b80003c97c0003ca640003cb520003cbb60003cc1a0003
+cc6c0003ccee0003cd360003cd8c0003ce1e0003cefc0003cf9a0003cfb0
+0003d0860003d1400003d1dc0003d2e80003d3a80003d4660003d5a80003
+d67c0003d79a0003d8a20003d9660003da140003dafe0003db940003dbf4
+0003dc6a0003dcba0003dcee0003dd2e0003dd700003dd860003ddc60003
+dddc0003de3a0003dea20003def60003df3a0003df800003dfce0003e014
+0003e0fc0003e1740003e1e40003e2180003e2740003e2b60003e2fc0003
+e3120003e3760003e3d80003e4200003e4360003e4cc0003e5560003e5a8
+0003e5fc0003e6680003e6d60003e74c0003e7be0003e85e0003e90c0003
+e9520003e9680003e9e60003ea600003eaa80003eabe0003eb2a0003eb40
+0003ebd20003ec660003ecda0003ed4e0003ed920003eda80003ee0a0003
+ee6a0003eeb40003eeca0003ef3e0003efb20003f0100003f06e0003f0c6
+0003f1180003f17a0003f19e0003f1b40003f1e60003f1fc0003f2220003
+f2380003f2b60003f31c0003f3aa0003f4120003f47e0003f51e0003f5b4
+0003f6300003f69e0003f6f40003f72c0003f7840003f7ba0003f7de0003
+f7f40003f81a0003f8300003f8560003f8860003f8b40003f8e40003f922
+0003f95c0003f99a0003f9f20003fa3e0003fa9e0003fb120003fb280003
+fb520003fb680003fba00003fbb60003fc280003fc3e0003fc940003fcdc
+0003fd020003fd380003fd700003fda60003fde60003fe0c0003fe320003
+fe480003fe880003fe9e0003fed00003feec0003ff200003ff8c0003ffd0
+0004001a000400300004006000040076000400e0000401280004013e0004
+01b2000401c80004023c00040252000402a600040310000403460004035c
+000403c2000403d8000404280004043e000404740004048a000404f80004
+050e000405ce0004066c000406d0000407300004077a000407c400040850
+000408e00004098a00040a3600040a8a00040ae000040b4c00040bb60004
+0be800040c1a00040c4c00040c7e00040d7a00040db200040e3c00040ec0
+00041082000412e80004159a000417b8000419f000041c6800041e380004
+210c0004236e000425f40004261c0004264400042678000426aa000426dc
+0004270c0004274a00042784000427c2000427fe0004284e0004288c0004
+28c40004290a00042950000429a4000429e800042a2c00042a7e00042ac4
+00042b0a00042b5c00042ba000042be200042c3200042c8200042cd40004
+2d3c00042d8a00042ddc00042e4400042e9600042ee400042f4a00042f9a
+00042fe80004304c000430c200043136000431c4000431ee000432180004
+32420004326a00043296000433ce000436120004372800043758000437ae
+000437de00043834000438600004389c000438ce000438e4000438fa0004
+391a00043a4400043a9600043ad800043b4600043c5800043d2200043d9e
+00043eaa00043f8a000441be0004436a0004448e000446580004476c0004
+489e0004494c00044a0200044a8c00044aee00044ba600044c5e00044e68
+00044fd4000451de000454b40004564e000457ce000458bc0004598c0004
+5d720004600e00046186000462b600046432000465b00004668a000466f6
+0004675a000467a6000467f000046886000468f0000469ee00046a4a0004
+6abe00046b3400046b9800046c5400046d4600046e1000046f8e00047094
+00047178000472760004749800047508000475dc000476da000477780004
+78180004794800047ab200047c4400047d9c00047eb200047fa4000480dc
+000481de000482a8000484d0000485600004861c000486ac000487b80004
+89d400048c7800048e7600049002000492d6000495e0000499f200049f8a
+0004a10e0004a47c0004a7520004aad00004ad840004b0100004b3680004
+b4f80004b78e0004ba6e0004bb440004bba60004bc040004bc700004bcdc
+0004bda20004bdce0004bdfa0004be260004be7e0004bed00004bf7c0004
+c0260004c0e40004c15e0004c1f80004c27e0004c3060004c5320004c75a
+0004c81e0004c9560004cacc0004cbe20004ccfa0004ce380004cf020004
+d0820004d1c20004d2f80004d4980004d6d40004d9120004daec0004dcfc
+0004df1a0004e0d60004e34e0004e5760004e7b60004e84c0004e93e0004
+ea680004eb400004ec1e0004ed340004ede80004ef4a0004f0600004f16e
+0004f1d60004f22e0004f27e0004f2da0004f3380004f3bc0004f4020004
+f4480004f4e00004f57a0004f5c20004f61e0004f67e0004f6b20004f716
+0004f77a0004f7c20004f8380004f8be0004f9440004f9f60004faa80004
+fb460004fbe20004fca00004fd5c0004fdd80004ff5400050026000500e0
+000501ba0005029200050320000503f4000504d600050586000506660005
+07360005088c0005091e00050986000509fa00050a4c00050a7a00050aa0
+00050ad200050af800050b1e00050b4200050b6800050b9600050bc40005
+0bea00050c1000050c3600050c5c00050c9400050cbc00050db600050e78
+00050f340005106a00051194000511f2000513300005139c000513be0005
+13e20005141a000514540005147600051498000514c6000514ea0005151a
+0005153e000515620005158a000515b2000515d400051610000516380005
+166000051688000516ac000516c4000516da000516f20005170800051720
+000517360005174e000517660005177e00051794000517aa000517c00005
+17d6000518000005195e00051a7200051a9800051bb600051be400051c1c
+00051c2c00051c5200051c6200051c8600051c9600051cbc00051ccc0005
+1cf000051d0000051d2400051d3400051d5a00051d6a00051d9600051dc2
+00051dfa00051e1200051e4000051e6e00051e9200051ec000051ee80005
+1f1000051f3800051f6600051f7600051fd400051ff20005201a00052042
+000520660005208c000520bc000520e60005211000052136000521660005
+2192000521be000521e8000522120005223e0005227a000522a8000522ea
+000522fa000523f0000524940005251e0005254a00052576000525a20005
+25d0000525e00005268e000526b4000526d6000526e60005279a000527c8
+000527f6000528060005297800052a8000052b9200052bbc00052be60005
+2c1000052c3a00052c4a00052dd200052ece00052ffa000530260005304e
+00053076000530a2000530b2000531c80005328a00053370000533940005
+33b8000533dc00053400000534100005354e0005360a0005370400053728
+0005374c0005376e00053792000537be000538fe000539280005394c0005
+397c00053aca00053af800053b1e00053b2e00053cd200053d8600053e82
+00053e9200053f5000053fb40005405200054062000541c4000542b60005
+43ea0005440e00054508000545300005455c0005456c000546360005475c
+0005488200054892000549840005499400054aaa00054adc00054b180005
+4b3e00054b6400054b9800054bcc00054bfa00054c1c00054c5400054c8c
+00054da800054eb000054eb000054f3000054fc4000550da000551f60005
+526200055294000552ea00055336000553b00005542a000554c20005557c
+000555d60005565c00055732000557fc000558e6000559ea00055aa80005
+5b1400055bb200055d3800055edc00056030000560580005617400056320
+000564de000566c0000566d8000566f00005681e000568360005685e0005
+6886000568ae000568d600056a2400056b7200056c0800056d0000056e92
+00056f5a00057100000571fe000573a0000574d4000575b4000576e80005
+78220005796e00057a1200057ab800057bf600057d2600057e9e00057f22
+00057f5c00057ffe000581120005822a00058328000583c8000584ba0005
+857c000585b0000586d4000588a8000588dc000589ba00058b6600058c24
+00058d4c00058ed400058f16000590220005906c00059136000592120005
+92d40005939c0005945400059552000595dc00059692000596fe000597ba
+000597d2000597ea000598020005981a0005987400059ad600059b1a0005
+9b4e00059baa00059c0600059c3800059c6e00059ca000059cda00059d0e
+00059d4000059d7e00059db000059fd60005a2420005a3a20005a52e0005
+a56c0005a5c20005a65e0005a77e0005a8980005a9e80005ab600005ac50
+0005ada00005aeae0005af860005b0ba0005b1380005b2780005b2aa0005
+b2dc0005b30e0005b3540005b3880005b3bc0005b3f60005b4300005b464
+0005b49e0005b4e40005b52a0005b5700005b5b60005b5e80005b61c0005
+b64e0005b6820005b6b60005b6ec0005b7200005b7560005b78e0005b7c2
+0005b7f40005b82a0005b8600005b89e0005b8d00005b9020005b9340005
+b96a0005b99c0005b9d20005ba100005ba460005ba7c0005bc500005bd64
+0005be000005be6c0005be860005bea60005bec60005bfcc0005c1080005
+c17c0005c24a0005c2700005c32c0005c4a40005c57a0005c7100005c824
+0005c84c0005c8740005c89c0005c8c40005c9480005c9d40005cb080005
+cb3c0005cca80005cd120005cd9a0005ce680005cf5e0005d0420005d0c8
+0005d1aa0005d2280005d3360005d4d60005d5a00005d7260005d7d20005
+d8c80005d9fc0005db940005dc960005dcca0005dd020005dd360005dd68
+0005dd920005ddc40005ddf80005de340005de680005de9e0005dec80005
+def20005df1c0005df460005df7a0005dfb00005dfe20005e02a0005e060
+0005e09c0005e0da0005e1180005e14a0005e17c0005e1ae0005e1e00005
+e2160005e24c0005e2820005e2b40005e2e80005e3260005e35c0005e392
+0005e5120005e6e20005e7e40005e9120005e93a0005ea620005ea8a0005
+ebe20005edea0005ef840005efaa0005efd00005eff80005f0200005f122
+0005f2040005f38e0005f5140005f6e40005f7b60005f88e0005f9e80005
+fb640005fc9e0005fd860005febc0005fee4000600540006007e000601b4
+0006032400060418000605760006070c0006091400060a8a00060abc0006
+0afa00060b2e00060b6c00060bba00060bf800060c4600060c8400060cb8
+00060cee00060d3a00060d8600060dd200060e1e00060e5400060e8a0006
+0ec800060f0400060f4a00060f8000060fb600060fec0006102800061062
+00061098000610d0000611260006115c000611ba000611ee0006122c0006
+12600006129c000612d00006141e000615d0000616c4000617ee00061816
+000619280006195000061a8800061c9400061e3200061e5800061e7e0006
+1ea600061ece00061fbc000620a000062224000622580006240a000624ce
+00062590000626b2000628180006294800062a2400062b6a00062b920006
+2cf000062d1a00062e4000062fae00063098000631dc0006321600063418
+00063576000635aa000635e80006361c0006365a000636a8000636e60006
+374200063780000637b4000637e80006383400063880000638cc00063918
+0006394c00063982000639c000063a1c00063a6400063a9a00063ad00006
+3b0600063b4200063b7c00063bb200063bec00063c3400063c6a00063cc8
+00063cfc00063d3a00063d6e00063daa00063e0200064002000642080006
+43aa000645c2000645f60006462c000646600006469c000647c800064966
+00064b1800064cf000064d2200064e6600065016000650dc000651d40006
+53340006542800065554000656dc0006578400065878000659d200065ace
+00065c0800065daa00065dc200065dda00065df200065e0a00065e220006
+5e3a00065e5200065e6a00065e8200065e9a00065eb200065eca00065fc8
+00065ff20006600a000660220006603a000660640006608e000660b80006
+60e20006612a000661640006619e000661d80006622000066268000662b0
+000662f80006648a0006668c0006690e00066a5600066c1e00066d380006
+6eb4000671940006746200067662000678d800067ae400067da0000680ce
+000684760006880e00068a4e00068bb400068d2800068f88000691e00006
+9362000694d2000696c8000698ce00069ad800069ce600069e820006a04e
+0006a1dc0006a37e0006a5680006a72c0006a8ee0006aaa80006ad180006
+af860006b1440006b3740006b5460006b7340006b95a0006bb2a0006bd0e
+0006be1a0006bf2e0006bfd40006c0620006c1fe0006c3fe0006c5c00006
+c7cc0006c9900006cb240006cce20006ce620006d0800006d2e80006d53c
+0006d7800006d9e60006db640006dd160006df100006e0e20006e1ee0006
+e3220006e4440006e60a0006e7c00006e8da0006e9fe0006eb0e0006ebe0
+0006ec9c0006ee280006ef7e0006f0cc0006f21a0006f4640006f69e0006
+f8b00006faba0006fce60006fe960006fff60007001c000701ae000701d6
+0007037e00070520000706a8000708ea00070b0e00070cd000070e840007
+103e00071218000714660007168a000716d20007179a0007186a00071930
+00071a0800071adc00071bb200071c8200071d5800071e2c00071f080007
+1fea000720c4000721a40007228400072368000724440007252400072612
+0007264400072676000726a8000726da0007270c0007273e000727700007
+27a2000727d400072806000728380007286a00072896000728c2000728ee
+0007291a000729420007296a0007299200072ad000072c1200072d520007
+2e9c00072fda0007310e00073256000733a6000734f2000736400007378c
+000738d200073a2000073b6e00073cbe00073e2a00073f96000740ee0007
+4252000743f8000745a20007474a000748ea00074a9000074c3a00074dec
+00074fa60007515e00075314000754c6000756740007582c000759e00007
+5b9600075d6a00075f4000076100000762cc000763900007645a00076520
+000765f2000766240007665600076688000766ba000767ea0007691a0007
+6a4600076b7800076d1200076eaa00077040000771dc0007722200077280
+000772de000773ea000774fa000776080007771000077806000778fc0007
+7a3a00077b7800077c0c00077d9200077f58000780a400078230000783b6
+0007857c000786780007876a000788200007891200078a3e00078bc40007
+8c3400078ce000078dda00078f3a00079128000792e20007946400079646
+0007981a00079a8e00079d3e00079dde000100000b7101080032007b0008
+00020010002800530000067cffff00040001b900200361b312153918be03
+61000100b4036e000100200368b2131639b903660333b2002b07bf035a00
+17035a0026035a00030020035ab21418394116036203330005002b035803
+330000002b035503330000002b035103330005002b035003330003002b03
+4c0333b2002b384115033300010077033300870333009603330003009903
+3300a9033300020004036d0014036d0002ffc0036db2131739b9036a0369
+b2002b0441150370003b0370009b037000ab0370000400040369000b036c
+0054036d009b036f00ab036f00050010034ab31d1e3904411d0365001403
+650034036400340365006403640005000403630012036300340363005703
+4a005403630062036300a8034a00d6036000080020035eb21a1c39b9ffe0
+036bb21a1c39410a036b03320003002b035c03320001002b035b0332b200
+2b20b80359b2141839411e035703320000002b035603320000002b035403
+320002002b035303320003002b035203320005002b034f03320005002b03
+4e03320005002b034d0332b2032b20b80332b31a1d39d7412e0332000103
+39035f000e0339033a033b000c032d032e032f000c032a032b032c000c00
+99033900010345032b0347000d033f033a0341000d033c032e033e000d00
+000246001002460002007f02440001023f023c0001002b023e023cb2012b
+efbb023d0001023d023cb2141f00bd023c0010023c000201870188b21a1f
+40b80189b310163900410e0188001001880002018301850002002b018401
+850002002b01860185b2022b80bb017f000100df017c406701dfe016171c
+d4d516171c7b7c161b0f7b1f7b2f7b037b7c19d1d216171c767716171c6d
+7016171c6c6f16171c6b6e161b5f6e7f6b026b6e7f721a747514151c676a
+14151c666914151c6568141b8f65a065d06503656885711a1973167a4319
+21794319210240b8031bb20b0e39b9ffc0031ab20e0e39b9ffc0031ab309
+0c3950bf030f0001031203130003002bffc002e3b21b1c39b9ffc002e3b2
+191939b9ffc002e3b2131639b9ffc002e3b2111139b9ffc002e3b20e0e39
+b9ffc002e3b20b0c39b9ffc002e3b309093940b802e2b317173940b802e2
+b3090e39104126025d0050025d0002000b024c001b024c006b024c000300
+0b024b001b024b0002023a02040016001f023802040012001f0232023100
+02002b023002310002002b022f0231001e001f022e0231b21e1f20b80231
+b31216390a412001f4000101ef01ee0002002b01ed01ee0002002b01ec01
+ee0002002b01eb01ee0002002b01e801e70003002b01e601e70004002b01
+e501e70002002bffca01e3b30b1139b9411d01e70001007601e7008601e7
+0002019401920002002b019301920002002b019201900006002b01910190
+0007002b018f01900002002b018e0190b2022bbfbf019000010070019000
+80019000020157b292042bb80153b291042bb8014fb297042bb80140b37f
+032b40b80143b21218394109012e012f0003002b011a011b0003002b010f
+b295022bb8010eb295032bb80104403bfc022b10f850f80240e61a1b399a
+9b032b9c9b042b9b970a2b9392042b9192062b9297042b9597042b989702
+2b9697032ba097019f97af97bf9703b903170316b2032b20411203150030
+031500400315005003150004031502f60003002b031402f60003002b0311
+02f6b2032b2f410f02f6000102de02db0002002b02dd02db0003002b02dc
+02db0006002b02d2b2bd062bb9ffc002b4b2101139410e02a802a7000600
+2b02a402a20006002b02a302a20006002bffc002a1b2121239b9ffc002a1
+b2090a39b80264b385022b40b80260b2151639b9ffc00260b20a0b39b9ff
+c0025fb2171839b9ffc0025eb2242939b9ffc0025ab31011391f4114025b
+000100e0025b0001000f024a0001001602490026024900020009022d0019
+022d0002ffc0022bb2111539b9ffc00229b30d113920b80223b2121639bd
+022202200002002b02210220b2042bc9411002200001021e02200003002b
+021f02200002002b01e001b50020002101df01b5b2262120b801dfb21e21
+39411a01dd01dc0002002b01db01dc0002002b01da01dc0002002b01d901
+dc0002002b01d801d70003002b01d701d60002002b01d601d4b2022bb0bf
+01d6000101d501d40002002b01d301d4b2022b69410b01d2000100b901d2
+000101d201d40002002b01d101d4b2022b20b801d0b2090c39b9ffca01cf
+b30b11392bbf01a300a401a300b401a30003ffe001a6b2131539410d018d
+018c0003002b018b018c0003002b018a018c0002002b0156b286022bb801
+55b280032bb80154b286052bb80152b287052bb80151b288052bb80150b2
+88032bb8014eb285032bb8014cb285022bb80142b287022bb8012cb28502
+2bb80118b285022bb9ffc00113b2345139b9ffe00113b22f3339b9ffe001
+13b2252939b9ffc00113b2242439b80113b2850a2bb9ffc00112b2171739
+b9ffc00112b20e1139b80111b285042bb80110400b85022bfafb042bfb85
+022bb8ffc0400af51011391ff601e0f601b8ffc04009b1151c3940e51a1b
+39b8ffc0402eaf0d0f3900b40140b450b460b470b480b4c0b4d0b4e0b4f0
+b409b4af641fe8e7042b898a072b8a8b062b8c8b062bb8ffc0b78e303239
+8e8d032bb8ffc040148d1e23398d8b022b8b85082b8281042b8180032bb8
+ffc0b3804a4d39b8ffc0b3803f4339b8ffc0b380343939b8ffc0b380282e
+39b8ffc0400c801d2339807e022b7f7e062bb8ffc0400c7d4549397d7e06
+2b7e85082bb8ffc04020881e23398887022b8785082b8685062b83840a2b
+8485062b7085808502bf8501415c02fd02fe02ff000c02f102f202f3000c
+02ee02ef02f0000c030902ef030b000d030302fe0305000d030002f20302
+000d0309003c0303003c0300003c02fd003c02f1003c02ee003c028f0290
+0291000c028302840285000c028002810282000c029b0281029d000d0295
+02900297000d029202840294000d029b003c0295003c0292003c028f003c
+0283003c0280003c021002110212000c020d020e020f000c020102020203
+000c01fe01ff0200000c000b0211009b02114009029f12bf12df12030f41
+560210005002100002001f020d003f020d007f020d0003001f01fe000102
+1901ff021b000d0213020e0215000d0219003c0213003c0210003c020d00
+3c0206003c0201003c01fe003c01bd01be01bf000c01b101b201b3000c01
+ae01af01b0000c01c901af01cb000d01c301be01c5000d01c001b201c200
+0d01c9003c01c3003c01c0003c01bd003c01b1003c01ae003c016d016e01
+6f000c016101620163000c015e015f0160000c01610166b2171f1f413f01
+66003f0166007f016600030179015f017b000d0173016e0175000d017001
+620172000d0179003c0173003c0170003c016d003c0166003c0161003c01
+5e003c01360137000f01300131000f01320133000e01340135000e012201
+23000f011c011d000f011e011f000e01200121000e01020103000e010001
+01000e010040a803641ffeff0f1b37151836151535151234150f33150c32
+15093115063015032f15002e1526270e28270f2a2b0e2c2b0f22230e2423
+0f1e1f0e201f0f0f10110c090a0b0c0607080c0304050c0001020c000340
+131a230003131f06031c1f1f0f3f0f7f0f032003011f034f03bf03ff0304
+1b011d0d18071a0d1510170d1204140d901b012c3c2a3c283c263c243c22
+3c203c1e3c1b3c183c153c123c0f3c093c063c033c003c503301b0124b00
+4b5442b013014b004b5342b0332b4bb8032052b0322b4bb009505b58b101
+018e59b0332bb00288b8010054b00488b8020054b012435a5b58b80119b1
+01018e851bb900010100b04b60858d59b1020042b00188b0235358b00188
+b0405158b02088b810005458b1020142595959b0374b5058b1020042592b
+1db0644b5358b0801d59b0324b5358b0901d59004bb03a51b01b23422b2b
+2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b732b2b2b2b7374732b2b2b2b2b2b2b
+2b2b2b2b2b2b2bb1282645b02a4561b02c4560442b2b2b2b2b2b2b2b2b2b
+2b2b002b2b2bb8010045b0fe4561b8010223442b2b2b2b2b2b2b2b2b2b2b
+2b2b2b2b2b2b2b2b732b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b
+2b2b2b2b73737373732b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b
+2b2b2b2b2b2b2b7473012b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b
+2b2b2b2b2b2b2b2b73742b2b2b0173742b2b2b2b2b2b2b2b2b2b2b2b2b2b
+2b2b2b2b2b2b2b2b2b2b2b2b2b732b2b2b2b74752b2b732b2b2b2b2b2b2b
+2b2b2b2b2b752b2b2b2b2b73737473742b2b2b2b2b2b2b2b2b2b2b2b2b2b
+2b2b732b2b2b732b0073742b2b2b2b2b2b2b2b2b2b00732b2b2b2b2b2b2b
+2b2b2b73742b2b2b2b2b2b73742b2b2b2b2b2b2b2b732b2b2b2b2b2b2b73
+73732b2b2b2b2b2b2b2b2b2b732b2b2b0143581b592b2bb018b0234b5342
+2b2b732b2b2b2b2b732b2b2b2b2b2b732b2b2bb8017c20456a44b8017d20
+456a44b8017e20456a44b8017f20456a44b8018020456a44b8018120456a
+44b8018220456a44b8018320456a44b8018420456a44b8018520456a44b8
+018620456a44b8018720456a44b8018820456a44b8018920456a4473732b
+2b2b732b2bb8023b20456a44b8023c20456a44b8023d20456a44b8023e20
+456a44b8023f20456a44b8024020456a44b8024120456a44b8024220456a
+44b8024320456a44b8024420456a44b8024520456a44b8024620456a44b8
+024720456a44732b732b2b7373002b2b2b732b2b2b2b01752b2b2b2b2b2b
+2b2b2b2b2b2b2b2b2b73732b73732b2b74b9034b034a4568b803324569b0
+408b6144007374752b2b2b2b2b2b2b752b2b73752bb109322b4bb0505242
+4bb008524bb008505bb01a23424bb0c8524bb036505bb00c234200>
+[16325 16313 16285 16297 16277 15917 16221 16141 16309 16337 16377 16233 15789
+16305 15509 16225 16125 16225 16025 15833 15913 16377 16217 15493 15789 15721
+16101 15669 16377 15065 17407 ] AllocGlyphStorage
+]def 
+108 44 
+PrepFor2015
+AddFontInfoBegin
+AddFontInfo
+/OrigFontType /TrueType def 
+/OrigFontName <4C75636964612053616E73> def
+/OrigFontStyle () def
+/FSType 2 def
+AddFontInfoEnd
+[16#2c 16#7c619e35 ] AddXUID
+Type42DictEnd
+15 3508 1492 <000100b9010f06a603f40006002bb5060601010005b802a2b50205020006
+01bb02a1000302a000002fedfdc0123939002fed39332f322f3130130103
+21152113b90281940400fc009402820172fed894fed7>/TT2DD6t00 AddT42Char 
+15 3688 1494 <ffff00c5010f06b203f4004705d4076b0000c0004000>/TT2DD6t00 AddT42Char 
+1 0 0 <00020100000005000500000300070000211121112521112101000400fc40
+0380fc800500fb0040048000>/TT2DD6t00 AddT42Char 
+/TT2DD6t00 findfont /CharStrings get begin
+/arrowright 1494 def
+/.notdef 0 def
+/arrowleft 1492 def
+end
+/TT2DD6t00 findfont /Encoding get
+dup 1 /arrowright put
+pop
+F /F1 0 /0 F /TT2DD6t00 mF 
+/F1S54YFFFFFFAB F1 [84.836 0 0 -85 0 0 ] mFS
+F1S54YFFFFFFAB Ji 
+2110 2034 M <01>S 
+F0S54YFFFFFFAB Ji 
+2189 2034 M ( most stable\))[51 51 51 51 51 51 51 51 51 51 51 51  0]xS 
+/DeviceGray dup setcolorspace /colspABC exch def
+0 5 scol 325 2145 M ([~, idx] = sort\(real\(lambda\)\);)[51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51  0]xS 
+325 2256 M (lambda_sorted = lambda\(idx\);)[51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51  0]xS 
+325 2367 M ( )S 
+325 2478 M (disp\()[51 51 51 51  0]xS 
+/DeviceRGB dup setcolorspace /colspABC exch def
+0.656 0.035 0.961 1 scol 581 2478 M ('Sorted by real part \(most negative first\):')[51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51
+51 51 51 51 51 51 51 51 51 51 51  0]xS 
+/DeviceGray dup setcolorspace /colspABC exch def
+0 5 scol 2834 2478 M (\);)[51  0]xS 
+325 2589 M (disp\(lambda_sorted\);)[51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51  0]xS 
+325 2700 M ( )S 
+/DeviceRGB dup setcolorspace /colspABC exch def
+0.75 0 0.75 1 scol 325 2811 M (% \(b\) & \(c\) Stability analysis)[51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51  0]xS 
+/DeviceGray dup setcolorspace /colspABC exch def
+0 5 scol 325 2922 M (real_parts = real\(lambda\);)[51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51  0]xS 
+325 3033 M (max_real_part = max\(real_parts\);)[51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51  0]xS 
+325 3144 M ( )S 
+325 3255 M (disp\()[51 51 51 51  0]xS 
+/DeviceRGB dup setcolorspace /colspABC exch def
+0.656 0.035 0.961 1 scol 581 3255 M ('Real parts of eigenvalues:')[51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51  0]xS 
+/DeviceGray dup setcolorspace /colspABC exch def
+0 5 scol 2015 3255 M (\);)[51  0]xS 
+325 3366 M (disp\(real_parts\);)[51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51  0]xS 
+325 3477 M ( )S 
+/DeviceRGB dup setcolorspace /colspABC exch def
+0.055 0 1 1 scol 325 3588 M (if)[51  0]xS 
+/DeviceGray dup setcolorspace /colspABC exch def
+0 5 scol 427 3588 M ( max_real_part < 0)[51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51  0]xS 
+325 3699 M (    disp\()[51 51 51 51 51 51 51 51  0]xS 
+/DeviceRGB dup setcolorspace /colspABC exch def
+0.656 0.035 0.961 1 scol 786 3699 M (')S 
+F1S54YFFFFFFAB Ji 
+837 3699 M <01>S 
+F0S54YFFFFFFAB Ji 
+916 3699 M ( All real parts are negative )[51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51  0]xS 
+F1S54YFFFFFFAB Ji 
+2395 3699 M <01>S 
+F0S54YFFFFFFAB Ji 
+2474 3699 M ( The system is ASYMPTOTICALLY STABLE.')[51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51
+51 51 51 51 51  0]xS 
+/DeviceGray dup setcolorspace /colspABC exch def
+0 5 scol 4424 3699 M (\);)[51  0]xS 
+/DeviceRGB dup setcolorspace /colspABC exch def
+0.055 0 1 1 scol 325 3810 M (else)[51 51 51  0]xS 
+/DeviceGray dup setcolorspace /colspABC exch def
+0 5 scol 325 3921 M (    )[51 51 51  0]xS 
+/DeviceRGB dup setcolorspace /colspABC exch def
+0.055 0 1 1 scol 530 3921 M (if)[51  0]xS 
+/DeviceGray dup setcolorspace /colspABC exch def
+0 5 scol 632 3921 M ( max_real_part > 0)[51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51  0]xS 
+325 4032 M (        disp\()[51 51 51 51 51 51 51 51 51 51 51 51  0]xS 
+/DeviceRGB dup setcolorspace /colspABC exch def
+0.656 0.035 0.961 1 scol 991 4032 M (')S 
+F1S54YFFFFFFAB Ji 
+1042 4032 M <01>S 
+F0S54YFFFFFFAB Ji 
+1121 4032 M ( At least one real part is positive )[51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51
+51 51 51  0]xS 
+F1S54YFFFFFFAB Ji 
+2957 4032 M <01>S 
+F0S54YFFFFFFAB Ji 
+3036 4032 M ( The system is UNSTABLE.')[51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51  0]xS 
+/DeviceGray dup setcolorspace /colspABC exch def
+0 5 scol 4322 4032 M (\);)[51  0]xS 
+325 4143 M (    )[51 51 51  0]xS 
+/DeviceRGB dup setcolorspace /colspABC exch def
+0.055 0 1 1 scol 530 4143 M (else)[51 51 51  0]xS 
+/DeviceGray dup setcolorspace /colspABC exch def
+0 5 scol 325 4254 M (        disp\()[51 51 51 51 51 51 51 51 51 51 51 51  0]xS 
+/DeviceRGB dup setcolorspace /colspABC exch def
+0.656 0.035 0.961 1 scol 991 4254 M (')S 
+F1S54YFFFFFFAB Ji 
+1042 4254 M <01>S 
+F0S54YFFFFFFAB Ji 
+1121 4254 M ( At least one eigenvalue has real part = 0 )[51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51
+51 51 51 51 51 51 51 51 51 51  0]xS 
+F1S54YFFFFFFAB Ji 
+3314 4254 M <01>S 
+F0S54YFFFFFFAB Ji 
+3393 4254 M ( Marginally stable \(not )[51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51  0]xS 
+Pscript_WinNT_Incr begin
+%%BeginResource: file Pscript_Win_GdiObject 5.0 0
+/SavedCTM null d/CTMsave{/SavedCTM SavedCTM currentmatrix d}b/CTMrestore
+{SavedCTM setmatrix}b/mp null d/ADO_mxRot null d/GDIHMatrix null d
+/GDIHPatternDict 22 dict d GDIHPatternDict `/PatternType 1 d/PaintType 2 d/Reps
+L2?{1}{5}? d/XStep 8 Reps mul d/YStep XStep d/BBox[0 0 XStep YStep]d/TilingType
+1 d/PaintProc{` 1 Lw[]0 sd PaintData , exec E}b/FGnd null d/BGnd null d
+/HS_Horizontal{horiz}b/HS_Vertical{vert}b/HS_FDiagonal{fdiag}b/HS_BDiagonal
+{biag}b/HS_Cross{horiz vert}b/HS_DiagCross{fdiag biag}b/MaxXYStep XStep YStep
+gt{XStep}{YStep}? d/horiz{Reps{0 4 M XStep 0 - 0 8 +}repeat 0 -8 Reps mul + K}b
+/vert{Reps{4 0 M 0 YStep - 8 0 +}repeat 0 -8 Reps mul + K}b/biag{Reps{0 0 M
+MaxXYStep @ - 0 YStep neg M MaxXYStep @ - 0 8 +}repeat 0 -8 Reps mul + 0 YStep
+M 8 8 - K}b/fdiag{Reps{0 0 M MaxXYStep @ neg - 0 YStep M MaxXYStep @ neg - 0 8
++}repeat 0 -8 Reps mul + MaxXYStep @ M 8 -8 - K}b E/makehatch{4 -2 $/yOrg ~ d
+/xOrg ~ d GDIHPatternDict/PaintData 3 -1 $ put CTMsave GDIHMatrix setmatrix
+GDIHPatternDict matrix xOrg yOrg + mp CTMrestore ~ U ~ 2 ^ put}b/h0{/h0
+/HS_Horizontal makehatch}b/h1{/h1/HS_Vertical makehatch}b/h2{/h2/HS_FDiagonal
+makehatch}b/h3{/h3/HS_BDiagonal makehatch}b/h4{/h4/HS_Cross makehatch}b/h5{/h5
+/HS_DiagCross makehatch}b/GDIBWPatternMx null d/pfprep{save 8 1 $
+/PatternOfTheDay 8 1 $ GDIBWPatternDict `/yOrg ~ d/xOrg ~ d/PaintData ~ d/yExt
+~ d/Width ~ d/BGnd ~ d/FGnd ~ d/Height yExt RepsV mul d/mx[Width 0 0 Height 0
+0]d E build_pattern ~ !}b/pfbf{/fEOFill ~ d pfprep hbf fEOFill{O}{L}? restore}b
+/GraphInit{GDIHMatrix null eq{/SavedCTM matrix d : ADO_mxRot concat 0 0 snap +
+: 0.48 @ GDIHPatternDict ` YStep mul ~ XStep mul ~ nonzero_dsnap YStep V ~
+XStep V ~ E +S/GDIHMatrix matrix currentmatrix readonly d ; : 0.24 -0.24 +S
+GDIBWPatternDict ` Width Height E nonzero_dsnap +S/GDIBWPatternMx matrix
+currentmatrix readonly d ; ;}if}b
+%%EndResource
+%%BeginResource: file Pscript_Win_GdiObject_L3 5.0 0
+/GDIBWPatternDict 25 dict @ `/PatternType 1 d/PaintType 1 d/RepsV 1 d/RepsH 1 d
+/BBox[0 0 RepsH 1]d/TilingType 1 d/XStep 1 d/YStep 1 d/Height 8 RepsV mul d
+/Width 8 d/mx[Width 0 0 Height neg 0 Height]d/FGnd null d/BGnd null d
+/SetBGndFGnd{BGnd null ne{BGnd aload ! scol BBox aload ! 2 ^ sub ~ 3 ^ sub ~
+rf}if FGnd null ne{FGnd aload ! scol}if}b/PaintProc{` SetBGndFGnd RepsH{Width
+Height F mx PaintData imagemask Width 0 +}repeat E}b E d/mp/makepattern , d
+/build_pattern{CTMsave GDIBWPatternMx setmatrix/nupangle where{! nupangle -90
+eq{nupangle R}if}if GDIBWPatternDict @ ` Width Height ne{Width Height gt{Width
+Height V 1}{1 Height Width V}? +S}if xOrg yOrg E matrix + mp CTMrestore}b/hbf
+{setpattern}b/hf{:/fEOFill ~ d ~ ! setpattern fEOFill{O}{L}? ;}b/pbf{: !
+/fEOFill ~ d GDIBWPatternDict `/yOrg ~ d/xOrg ~ d/PaintData ~ d/OutputBPP ~ d
+/Height ~ d/Width ~ d/PaintType 1 d/PatternType 1 d/TilingType 1 d/BBox[0 0
+Width Height]d/XStep Width d/YStep Height d/mx xOrg yOrg matrix + d 20 dict @ `
+/ImageType 1 d/Width Width d/Height Height d/ImageMatrix[1 0 0 1 0 0]d
+/BitsPerComponent 8 d OutputBPP 24 eq{/Decode[0 1 0 1 0 1]d}{OutputBPP 8 eq{
+/Decode[0 1]d}{/Decode[0 1 0 1 0 1 0 1]d}?}?/DataSource{PaintData}d E/ImageDict
+~ d/PaintProc{` ImageDict image E}b & mx makepattern setpattern E fEOFill{O}{L}
+? ;}b/mask_pbf{:/fEOFill ~ d 20 dict `/yOrg ~ d/xOrg ~ d/PaintData ~ d/Height ~
+d/Width ~ d/PatternType 1 d/PaintType 2 d/TilingType 1 d/BBox[0 0 Width Height]
+d/XStep Width d/YStep Height d/mx xOrg yOrg matrix + d/PaintProc{` Width Height
+T 1 1 dtransform abs ~ abs ~ 0 0 3 -1 $ 0 0 6 array astore{PaintData}imagemask
+E}b & mx makepattern setpattern E fEOFill{O}{L}? ;}b/grf4{4 dict `/ShadingType
+4 d/DataSource ~ d/ColorSpace ~ d & E shfill}b
+%%EndResource
+end reinitialize
+/DeviceGray dup setcolorspace /colspABC exch def
+0 5 scol 0 Lj 2 Lc 8 Lw solid N 4600 4242 M 4633 4208 I K 
+N 4600 4217 M 4600 4242 I K 
+N 4600 4242 M 4625 4242 I K 
+/DeviceRGB dup setcolorspace /colspABC exch def
+0.656 0.035 0.961 1 scol 325 4365 M (asymptotically stable\).')[51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51  0]xS 
+/DeviceGray dup setcolorspace /colspABC exch def
+0 5 scol 1554 4365 M (\);)[51  0]xS 
+325 4475 M (    )[51 51 51  0]xS 
+/DeviceRGB dup setcolorspace /colspABC exch def
+0.055 0 1 1 scol 530 4475 M (end)[51 51  0]xS 
+325 4586 M (end)[51 51  0]xS 
+/DeviceGray dup setcolorspace /colspABC exch def
+0 5 scol 325 4697 M ( )S 
+/DeviceRGB dup setcolorspace /colspABC exch def
+0.75 0 0.75 1 scol 325 4808 M (% Optional: plot pole locations)[51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51  0]xS 
+/DeviceGray dup setcolorspace /colspABC exch def
+0 5 scol 325 4919 M (figure;)[51 51 51 51 51 51  0]xS 
+325 5030 M (plot\(real\(lambda\), imag\(lambda\), )[51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51
+ 0]xS 
+/DeviceRGB dup setcolorspace /colspABC exch def
+0.656 0.035 0.961 1 scol 2015 5030 M ('rx')[51 51 51  0]xS 
+/DeviceGray dup setcolorspace /colspABC exch def
+0 5 scol 2219 5030 M (, )[51  0]xS 
+/DeviceRGB dup setcolorspace /colspABC exch def
+0.656 0.035 0.961 1 scol 2322 5030 M ('MarkerSize')[51 51 51 51 51 51 51 51 51 51 51  0]xS 
+/DeviceGray dup setcolorspace /colspABC exch def
+0 5 scol 2936 5030 M (, 12, )[51 51 51 51 51  0]xS 
+/DeviceRGB dup setcolorspace /colspABC exch def
+0.656 0.035 0.961 1 scol 3243 5030 M ('LineWidth')[51 51 51 51 51 51 51 51 51 51  0]xS 
+/DeviceGray dup setcolorspace /colspABC exch def
+0 5 scol 3807 5030 M (, 2\);)[51 51 51 51  0]xS 
+325 5141 M (grid )[51 51 51 51  0]xS 
+/DeviceRGB dup setcolorspace /colspABC exch def
+0.656 0.035 0.961 1 scol 581 5141 M (on)[51  0]xS 
+/DeviceGray dup setcolorspace /colspABC exch def
+0 5 scol 683 5141 M (; axis )[51 51 51 51 51 51  0]xS 
+/DeviceRGB dup setcolorspace /colspABC exch def
+0.656 0.035 0.961 1 scol 1042 5141 M (equal)[51 51 51 51  0]xS 
+/DeviceGray dup setcolorspace /colspABC exch def
+0 5 scol 1298 5141 M (;)S 
+325 5252 M (xlabel\()[51 51 51 51 51 51  0]xS 
+/DeviceRGB dup setcolorspace /colspABC exch def
+0.656 0.035 0.961 1 scol 683 5252 M ('Real')[51 51 51 51 51  0]xS 
+/DeviceGray dup setcolorspace /colspABC exch def
+0 5 scol 991 5252 M (\); ylabel\()[51 51 51 51 51 51 51 51 51  0]xS 
+/DeviceRGB dup setcolorspace /colspABC exch def
+0.656 0.035 0.961 1 scol 1503 5252 M ('Imaginary')[51 51 51 51 51 51 51 51 51 51  0]xS 
+/DeviceGray dup setcolorspace /colspABC exch def
+0 5 scol 2066 5252 M (\);)[51  0]xS 
+325 5363 M (title\()[51 51 51 51 51  0]xS 
+/DeviceRGB dup setcolorspace /colspABC exch def
+0.656 0.035 0.961 1 scol 632 5363 M ('Pole locations of system A')[51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51  0]xS 
+/DeviceGray dup setcolorspace /colspABC exch def
+0 5 scol 2066 5363 M (\);)[51  0]xS 
+325 5474 M (line\([0 0], ylim, )[51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51  0]xS 
+/DeviceRGB dup setcolorspace /colspABC exch def
+0.656 0.035 0.961 1 scol 1247 5474 M ('Color')[51 51 51 51 51 51  0]xS 
+/DeviceGray dup setcolorspace /colspABC exch def
+0 5 scol 1605 5474 M (,)S 
+/DeviceRGB dup setcolorspace /colspABC exch def
+0.656 0.035 0.961 1 scol 1656 5474 M ('k')[51 51  0]xS 
+/DeviceGray dup setcolorspace /colspABC exch def
+0 5 scol 1810 5474 M (,)S 
+/DeviceRGB dup setcolorspace /colspABC exch def
+0.656 0.035 0.961 1 scol 1861 5474 M ('LineStyle')[51 51 51 51 51 51 51 51 51 51  0]xS 
+/DeviceGray dup setcolorspace /colspABC exch def
+0 5 scol 2424 5474 M (,)S 
+/DeviceRGB dup setcolorspace /colspABC exch def
+0.656 0.035 0.961 1 scol 2475 5474 M ('--')[51 51 51  0]xS 
+/DeviceGray dup setcolorspace /colspABC exch def
+0 5 scol 2680 5474 M (\);  )[51 51 51  0]xS 
+/DeviceRGB dup setcolorspace /colspABC exch def
+0.75 0 0.75 1 scol 2885 5474 M (% imaginary axis)[51 51 51 51 51 51 51 51 51 51 51 51 51 51 51  0]xS 
+/DeviceGray dup setcolorspace /colspABC exch def
+0 5 scol 325 5585 M (Eigenvalues of A:)[51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51  0]xS 
+325 5696 M (  -0.5670 + 2.0103i)[51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51  0]xS 
+325 5807 M (  -0.5670 - 2.0103i)[51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51  0]xS 
+325 5918 M (  -0.9330 + 1.2849i)[51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51  0]xS 
+325 6029 M (  -0.9330 - 1.2849i)[51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51  0]xS 
+LH
+(%%[Page: 1]%%) = 
+%%PageTrailer
+
+%%Page: 2 2
+%%PageBoundingBox: 0 0 612 792
+%%EndPageComments
+%%BeginPageSetup
+/DeviceRGB dup setcolorspace /colspABC exch def
+mysetup concat colspRefresh
+%%EndPageSetup
+
+/DeviceGray dup setcolorspace /colspABC exch def
+0 5 scol F0S70YFFFFFF8F Ji 
+300 417 M (MATLAB Command Window)[68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68  0]xS 
+4333 417 M (Page 2)[68 68 68 68 68  0]xS 
+F0S54YFFFFFFAB Ji 
+325 702 M ( )S 
+325 813 M (Sorted by real part \(most negative first\):)[51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51
+51 51 51 51 51 51 51 51 51  0]xS 
+325 924 M (  -0.9330 + 1.2849i)[51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51  0]xS 
+325 1035 M (  -0.9330 - 1.2849i)[51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51  0]xS 
+325 1146 M (  -0.5670 + 2.0103i)[51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51  0]xS 
+325 1257 M (  -0.5670 - 2.0103i)[51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51  0]xS 
+325 1368 M ( )S 
+325 1479 M (Real parts of eigenvalues:)[51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51  0]xS 
+325 1590 M (   -0.5670)[51 51 51 51 51 51 51 51 51  0]xS 
+325 1701 M (   -0.5670)[51 51 51 51 51 51 51 51 51  0]xS 
+325 1812 M (   -0.9330)[51 51 51 51 51 51 51 51 51  0]xS 
+325 1923 M (   -0.9330)[51 51 51 51 51 51 51 51 51  0]xS 
+325 2034 M ( )S 
+F1S54YFFFFFFAB Ji 
+325 2145 M <01>S 
+F0S54YFFFFFFAB Ji 
+404 2145 M ( All real parts are negative )[51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51  0]xS 
+F1S54YFFFFFFAB Ji 
+1883 2145 M <01>S 
+F0S54YFFFFFFAB Ji 
+1962 2145 M ( The system is ASYMPTOTICALLY STABLE.)[51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51
+51 51 51 51  0]xS 
+325 2256 M (>> whos)[51 51 51 51 51 51  0]xS 
+325 2367 M (  Name               Size            Bytes  Class     Attributes)
+[51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51
+51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51  0]xS 
+325 2478 M ( )S 
+325 2589 M (  A                  4x4               128  double              )
+[51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51
+51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51  0]xS 
+325 2700 M (  idx                4x1                32  double              )
+[51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51
+51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51  0]xS 
+325 2811 M (  lambda             4x1                64  double    complex   )
+[51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51
+51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51  0]xS 
+325 2922 M (  lambda_sorted      4x1                64  double    complex   )
+[51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51
+51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51  0]xS 
+325 3033 M (  max_real_part      1x1                 8  double              )
+[51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51
+51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51  0]xS 
+325 3144 M (  real_parts         4x1                32  double              )
+[51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51
+51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51  0]xS 
+325 3255 M ( )S 
+325 3366 M (>> edit )[51 51 51 51 51 51 51  0]xS 
+/DeviceRGB dup setcolorspace /colspABC exch def
+0.656 0.035 0.961 1 scol 735 3366 M (mywork.m)[51 51 51 51 51 51 51  0]xS 
+/DeviceGray dup setcolorspace /colspABC exch def
+0 5 scol 1144 3366 M ( )S 
+325 3477 M (>> )[51 51  0]xS 
+/DeviceRGB dup setcolorspace /colspABC exch def
+0.055 0 1 1 scol 479 3477 M (end)[51 51  0]xS 
+0.719 0.191 0.172 1 scol 325 3588 M ( end)[51 51 51  0]xS 
+325 3699 M ( )S 
+387 VM?
+15 3590 1493 <000100de000003c205ed0006003ab40502000601ba02a1000002a0b60401
+0106060003b802a2b40440070804b802a2b132302b011a18104ded39332f
+322f002ffdfdc012393931300101251123110502500172fed894fed805ed
+fd7f94fc00040094>/TT2DD6t00 AddT42Char 
+/TT2DD6t00 findfont /CharStrings get begin
+/arrowup 1493 def
+end
+/TT2DD6t00 findfont /Encoding get
+dup 2 /arrowup put
+pop
+F1S54YFFFFFFAB Ji 
+376 3699 M <02>S 
+/DeviceGray dup setcolorspace /colspABC exch def
+0 5 scol F0S54YFFFFFFAB Ji 
+425 3699 M ( )S 
+/DeviceRGB dup setcolorspace /colspABC exch def
+0.719 0.191 0.172 1 scol 325 3810 M (Error: Illegal use of reserved keyword "end".)[51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51 51
+51 51 51 51 51 51 51 51 51 51 51 51  0]xS 
+325 3921 M ( )S 
+/DeviceGray dup setcolorspace /colspABC exch def
+0 5 scol 376 3921 M ( )S 
+325 4032 M (>> )[51 51  0]xS 
+LH
+(%%[Page: 2]%%) = 
+%%PageTrailer
+
+%%Trailer
+%%BoundingBox: 0 0 612 792
+%%DocumentNeededResources: 
+%%+ font Courier
+%%DocumentSuppliedResources: 
+%%+ procset Pscript_WinNT_ErrorHandler 5.0 0
+%%+ procset Pscript_FatalError 5.0 0
+%%+ procset Pscript_Win_Basic 5.0 0
+%%+ procset Pscript_Win_Utils_L2 5.0 0
+%%+ procset Pscript_Text 5.0 0
+%%+ procset Pscript_Encoding256 5.0 0
+%%+ procset Pscript_T42Hdr 5.0 0
+%%+ procset Pscript_Win_GdiObject 5.0 0
+%%+ procset Pscript_Win_GdiObject_L3 5.0 0
+Pscript_WinNT_Incr dup /terminate get exec
+ehsave restore
+%%Pages: 2
+(%%[LastPage]%%) = 
+%%EOF
+

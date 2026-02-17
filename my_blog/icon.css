@@ -1,0 +1,64 @@
+body{
+   background-color: yellowgreen;
+}
+.icons {
+   text-align: center;
+   margin-right: 10px;
+}
+.fa-brands.fa-youtube.fa-5x{
+   color: red;
+}
+.fa-brands.fa-youtube.fa-5x:hover{
+   color: black;
+}
+.fa-brands.fa-twitter.fa-5x{
+   color: blue;
+}
+.fa-brands.fa-twitter.fa-5x:hover{
+   color: black;
+}
+.fa-brands.fa-instagram.fa-5x{
+   color: red;
+}
+.fa-brands.fa-instagram.fa-5x:hover{
+   color: black;
+}
+.fa-brands.fa-facebook.fa-5x{
+   color: blue;
+}
+.fa-brands.fa-facebook.fa-5x:hover{
+   color: black;
+}
+.fa-brands.fa-linkedin.fa-5x{
+   color: blue;
+}
+.fa-brands.fa-linkedin.fa-5x:hover{
+   color: black;
+}
+.fa-brands.fa-tiktok.fa-5x{
+   color: black;
+}
+.fa-brands.fa-tiktok.fa-5x:hover{
+   color: gold;
+}
+.fa-brands.fa-github.fa-5x{
+   color: black;
+}
+.fa-brands.fa-github.fa-5x:hover{
+   color: gray;
+}
+.fa-brands.fa-telegram.fa-5x{
+   color: blue;
+}
+.fa-brands.fa-telegram.fa-5x:hover{
+   color: black;
+}
+.fa-brands.fa-whatsapp.fa-5x{
+   color: green;
+}
+.fa-brands.fa-whatsapp.fa-5x:hover{
+   color: black;
+}              
+.fa-brands.fa-discord.fa-5x{
+   color: purple;
+}

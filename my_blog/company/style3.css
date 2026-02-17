@@ -1,0 +1,56 @@
+body{
+   background-image: url(../company/mylogo22.jpg);
+   margin: 0px;
+}
+.box{
+   width: 300px;
+   height: 250px;
+   border: 5px solid black;
+   line-height: 100px;
+   text-align: center;
+   font-family: Arial, sans-serif;
+   font-size: 24px;
+}  
+.box0{
+   width: 300px;
+   height: 250px;
+   border: 5px solid black;
+   line-height: 100px;
+   text-align: center;
+   font-family: Arial, sans-serif;
+   font-size: 24px;
+   position: relative;
+}  
+#box1{
+   background-color: lightblue;
+   margin-top: 50px;
+   margin-left: 50px;
+   margin-top: 200px;
+   position: relative;
+   
+}
+#box2{
+   background-color: lightgreen;
+   margin-left: auto;
+   margin-top: 50px;
+   margin-right: 50px;
+}
+#box3{
+   background-color: red;
+   width: 250px;
+   height: 150px;
+   position: absolute;
+   top:50px;
+   left:25px;
+   border:2px solid;
+}
+#box4{
+   background-color:blueviolet;
+   height: 100px;
+   width: 150px;
+   position: absolute;
+   top:50px;
+   left:25px;
+   border: 2px solid;
+}
+

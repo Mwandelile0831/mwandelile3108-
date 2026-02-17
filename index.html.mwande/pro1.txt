@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+   body{
+        background-color:green; }
+      h{
+       font-family:courier;
+       color:red; }
+      p{
+       color:blue; }
+    pre{
+       font-family:italic; 
+       color:tomato;}
+ 
+</style>
+</head>
+<body>
+     <h> <mark>AYUBU WATSON MWANDELILE </mark> </h>
+     <p> MWANDELILE Automaker|IoT & Programmer </p>
+     <pre>
+    Hello! my name is Ayubu Watson Mwandelile,I am studying at NATIONAL INSTUTE OF TRANSPORT(N.I.T).
+     In automobile engineering at my first year of study,it covers the completely of four years studies.   
+     i am a beginner in programming and web developing.I NEED YOUR SUPPORT AS FOLLOWS
+    I started few months ago but i thanks the Almighty GOD for his faithfullness to me to reach
+    this level of these things.I am not actually based on studying these(programming and web development)
+    but due to passion and aim to transform the Automotive-mechanical industry to more advanced
+    digital mechanical by including AI,ML and coding so as to meet the demand and development
+    of the universe.  
+    i need your support through prayers and others.My aim to share this article to you,i would 
+    like to introduce to you  that few months to come i'll be participating in solving social 
+    problems,and what i need from you is your views on those QUESTIONNAIRES.
+           THANK YOU!
+          Faithfully,
+          phenon3108.
+     </pre>
+</body>
+</html>

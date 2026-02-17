@@ -1,0 +1,8 @@
+clc
+clear all
+syms xy
+eq1 = 3*x + 10*y == 30;
+eq2 = 5*x + 21*y == 50;
+sol = solve ([eq1,eq2],[x,y]);
+disp(sol.x)
+disp(sol.y)
